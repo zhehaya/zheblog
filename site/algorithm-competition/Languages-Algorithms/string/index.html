@@ -267,6 +267,26 @@
   
 
       
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../math-note/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/" class="md-tabs__link">
+          
+  
+  
+  大学数学笔记
+
+        </a>
+      </li>
+    
+  
+
+      
     </ul>
   </div>
 </nav>
@@ -1967,6 +1987,149 @@
   
 
     
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大学数学笔记
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大学数学笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../math-note/%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../math-note/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    解析几何
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../math-note/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高等代数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
   </ul>
 </nav>
                   </div>
@@ -2159,7 +2322,7 @@
 <p>最后要说明的是哈希碰撞，因为要对Q取余，所以有可能出现两个字符串哈希值一样的情况，这就叫哈希碰撞，虽然概率小，但是某些人喜欢卡掉用朴素方法实现的哈希。这个时候通常需要用双哈希一类的技巧。</p>
 <p>双哈希，指的是对字符串应用两对不同的 P和Q得到不同的哈希值。只有这两个哈希值都对应相同，才判定两个字符串相同（相当于上了两重保障）。 </p>
 <p>另外朴素方法中为了有效避免哈希碰撞，进制P常用的数值有31,131,1313,13131,131313等。</p>
-<p>还有要是一个题目中即使用hash也可能会被时间卡掉，这是因为取模会花费大量时间，可以使用unsigned long long的自然溢出（相当于对<span class="arithmatex">\(2^{64}\)</span>取模）(但不会被时间卡的时候**千万别写**)。</p>
+<p>还有要是一个题目中即使用hash也可能会被时间卡掉，这是因为取模会花费大量时间，可以使用unsigned long long的自然溢出（相当于对<span class="arithmatex">\(2^{64}\)</span>取模）(但不会被时间卡的时候<strong>千万别写</strong>)。</p>
 <p>题目：洛谷P3763,P3370,P3501,P4391P5270,P5537</p>
 <h2 id="2manacher">2.Manacher算法<a class="headerlink" href="#2manacher" title="Permanent link">&para;</a></h2>
 <p>用于解决最大回文子串的有效算法。</p>
@@ -2181,7 +2344,7 @@
 <p>容易发现总复杂度为 <span class="arithmatex">\(O(n)\)</span> </p>
 <p>题目：洛谷P3805</p>
 <h2 id="3kmp">3.KMP算法<a class="headerlink" href="#3kmp" title="Permanent link">&para;</a></h2>
-<p>对于在一个长字符串中找另一个短字符串（有可能多次出现，都要找到）通常叫做**模式匹配**，KMP算法是解决模式匹配问题的一个非常有效的算法。</p>
+<p>对于在一个长字符串中找另一个短字符串（有可能多次出现，都要找到）通常叫做<strong>模式匹配</strong>，KMP算法是解决模式匹配问题的一个非常有效的算法。</p>
 <p>先来看朴素的模式匹配算法，即为暴力，把长字符串一个一个扫过去，对于扫过的每一个字符，都逐个往后匹配短字符串的内容，复杂度最优能达到 <span class="arithmatex">\(O(n)\)</span> (前面每一个刚开始都不匹配），最差能达到 <span class="arithmatex">\(O(nm)\)</span> </p>
 <p>如何进行改进？观察暴力法的过程，可以发现一些被浪费的时间，有些字符会被扫很多遍，以长字符串S="abababc",短字符串P="ababc"为例来分析我们如何进行优化：</p>
 <p>刚开始扫描S，从第一个开始往后匹配,只能匹配到"abab",再往后便不能匹配，按照暴力算法就再从第二个往后匹配……</p>
@@ -2191,9 +2354,9 @@
 <li>一个字符串S的 <strong>border</strong>，是这样一个字符串 <span class="arithmatex">\(S_{0}\)</span> ，满足 <span class="arithmatex">\(S_{0}\)</span><strong>既是S的前缀也是S的后缀，但</strong><span class="arithmatex">\(S_{0}\ne S\)</span><strong>。</strong></li>
 <li>一个字符串可以有多个 border，也可以一个 border 都没有。</li>
 </ul>
-<p>由此定义**前缀数组  **<span class="arithmatex">\(next[i]\)</span> ：</p>
+<p>由此定义<strong>前缀数组</strong><span class="arithmatex">\(next[i]\)</span> ：</p>
 <ul>
-<li><span class="arithmatex">\(next[i]\)</span> 表示 的前缀 <span class="arithmatex">\(S[0...i-1]\)</span> 的**最长的 border 的长度**。特别地,若不存在任何 border，则<span class="arithmatex">\(next[i]=0\)</span>。 </li>
+<li><span class="arithmatex">\(next[i]\)</span> 表示 的前缀 <span class="arithmatex">\(S[0...i-1]\)</span> 的<strong>最长的 border 的长度</strong>。特别地,若不存在任何 border，则<span class="arithmatex">\(next[i]=0\)</span>。 </li>
 </ul>
 <p>那么该如何计算前缀数组?从一个例子出发：</p>
 <p>P="abcaab",前缀数组计算过程如下表所示,每行带下画线的子串是最长公共前后缀border。</p>
@@ -2291,7 +2454,7 @@
 </code></pre></div>
 <p>当把字符串插入完后，接下来便是应用</p>
 <p>最常用的是查询。</p>
-<p>以洛谷上的模版字典树**P8306**为例</p>
+<p>以洛谷上的模版字典树<strong>P8306</strong>为例</p>
 <p><a href="https://www.luogu.com.cn/problem/P8306">【模板】字典树 - 洛谷</a></p>
 <p>可以看出要求是查询某字符串是多少字符串的前缀，于是我们可以写出查询函数，和插入函数很类似，只是遇到无法匹配时返回0以及一些别的细节：</p>
 <div class="highlight"><pre><span></span><code><span class="kt">int</span><span class="w"> </span><span class="nf">find</span><span class="p">(</span><span class="kt">char</span><span class="w"> </span><span class="n">str</span><span class="p">[]){</span>
