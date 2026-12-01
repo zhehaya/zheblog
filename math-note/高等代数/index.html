@@ -1,0 +1,2591 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://zhehaya.cloud/math-note/%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/">
+      
+      
+        <link rel="prev" href="../%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95/">
+      
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../image/头像.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>高等代数 - zhehaya blog</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/comments.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/style.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="zhehaya blog" class="md-header__button md-logo" aria-label="zhehaya blog" data-md-component="logo">
+      
+  <img src="../../image/头像.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            zhehaya blog
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              高等代数
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/zhehaya/zheblog" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OI%E7%AC%94%E8%AE%B0/" class="md-tabs__link">
+          
+  
+  
+  OI笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../algorithm-competition/" class="md-tabs__link">
+          
+  
+  
+  算法竞赛
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/" class="md-tabs__link">
+          
+  
+  
+  大学数学笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="zhehaya blog" class="md-nav__button md-logo" aria-label="zhehaya blog" data-md-component="logo">
+      
+  <img src="../../image/头像.svg" alt="logo">
+
+    </a>
+    zhehaya blog
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/zhehaya/zheblog" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OI笔记
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OI笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OI笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/10.14%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10.14模拟赛总结
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/2.22%E6%80%BB%E7%BB%93%26%E5%8F%8D%E6%80%9D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.22总结&amp;反思
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/2.23%E6%80%BB%E7%BB%93%26%E5%8F%8D%E6%80%9D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.23总结&反思
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/2.24%E6%80%BB%E7%BB%93%26%E5%8F%8D%E6%80%9D%28%E9%99%84%E5%8A%A0%E4%B9%8B%E5%90%8E%E8%AE%A1%E5%88%92/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.24总结&反思(附加之后计划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/8.6%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.6模拟赛总结
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/8.8%E8%B6%A3%E9%A2%98%E6%9D%82%E9%A2%98%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.8趣题杂题学习笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/NOI%202016%20%E5%BE%AA%E7%8E%AF%E4%B9%8B%E7%BE%8E/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    T574434 入穿入烂
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/P10977%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P10977笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/P7831%E8%AE%B0%E5%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P1781记录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%5BAGC019F%5D%20Yes%20or%20No/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [AGC019F] Yes or No
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/csps%E5%88%9D%E8%B5%9B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CSP-S初赛复习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/trick%E8%AE%B0%E5%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    trick记录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%8D%9A%E5%BC%88%E8%AE%BA%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    博弈论学习笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%8F%8D%E6%80%9D10.15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反思10.15
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%9B%BD%E5%BA%86day1%E8%A1%A5%E9%A2%98/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    国庆day1补题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%A4%B1%E6%84%8F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    失意
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%AE%B9%E6%96%A5%E5%92%8C%E5%8F%8D%E6%BC%94/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    容斥和反演
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E6%9C%9F%E6%9C%9B%E4%B8%8E%E6%A6%82%E7%8E%87%E8%AE%B0%E5%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期望与概率记录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E6%9E%84%E9%80%A0%E9%A2%98%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    构造题学习笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E7%9C%81%E9%80%89%E5%A4%87%E8%80%83%E8%AE%B0%E5%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    省选备考记录（12月15号始
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E7%BB%84%E5%90%88%E6%95%B0%E5%AD%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    组合数学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E7%BD%91%E7%BB%9C%E6%B5%81%E6%9D%82%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网络流杂笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E8%AF%A5%E6%B3%A8%E6%84%8F%E7%9A%84%E5%9F%BA%E7%A1%80/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    该注意的基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E9%A2%98%E7%9B%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    不一样的询问
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E9%A2%98%E7%9B%AE%E8%AE%B0%E5%BD%95%EF%BC%88%E5%B7%B2%E5%AE%8C%E7%BB%93/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法&amp;题目&amp;trick&amp;重要点记录（十月初始）（持续更新(已完结
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法竞赛
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    算法竞赛
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法竞赛
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/misc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    杂记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ACM板子
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    语言-算法理解
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    语言-算法理解
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/Hall/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    霍尔定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/catalan-ideas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    卡特兰数类似物的几何思想
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/connectde-component/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    连通性相关内容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网络流杂记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/inversion-properties/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    逆序对的性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/linear-basis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    线性基
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/shortest-paths-spanning-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    最短路和生成树算法的证明
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/string/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    字符串算法学习笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/%E7%A4%BA%E4%BE%8B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    示例
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/%E9%87%8D%E8%BD%BD%E8%BF%90%E7%AE%97%E7%AC%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    重载运算符
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    题目理解
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    题目理解
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/problem/2026ICPConline1A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026ICPConline1A
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/problem/CF2244D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CF2244D
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/problem/P1950/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P1950
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/problem/P4653/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P4653
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大学数学笔记
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大学数学笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    解析几何
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高等代数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">高等代数<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h1 id="_2">第一章<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h1>
+<h2 id="_3">数域<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<ul>
+<li>数域<span class="arithmatex">\(P\)</span>为一些复数组成的集合，包含0和1，支持任意两数加减乘除（除不包含除0）（即支持四则运算封闭）</li>
+<li><span class="arithmatex">\(\mathbb{Q}\)</span>一定包含在数域里，<span class="arithmatex">\(\mathbb{Q}\)</span>是最小的数域，任何数域都有无穷多元素。</li>
+<li><span class="arithmatex">\(\mathbb{Q}(x)=\{a+bx|a,b\in\mathbb{Q}\}\)</span></li>
+<li><span class="arithmatex">\(\mathbb{Q}(\sqrt{p})\)</span>是数域，<span class="arithmatex">\(p\)</span>为质数</li>
+</ul>
+<h2 id="_4">多项式<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p><span class="arithmatex">\(P[x]\)</span>表示系数在数域<span class="arithmatex">\(P\)</span>上的一元多项式环，<span class="arithmatex">\(P\)</span>为其系数域</p>
+</li>
+<li>
+<p><span class="arithmatex">\(\partial(f(x))\)</span>表示<span class="arithmatex">\(f(x)\)</span>的次数，特别的，零多项式（系数全为0，即0）不定义次数。</p>
+</li>
+<li>
+<p>首项<span class="arithmatex">\(a_nx^n\)</span>和首项系数<span class="arithmatex">\(a_n\)</span></p>
+</li>
+<li>
+<p>多项式相等即除去系数为零的项外，所有同此项的系数全部都相等</p>
+</li>
+<li>
+<p><span class="arithmatex">\(\partial(f(x)g(x))=\partial(f(x))+\partial(g(x))\)</span></p>
+<p><span class="arithmatex">\(\partial(f(x)\pm g(x))\le max(\partial(f(x)),\partial(g(x)))\)</span>，当<span class="arithmatex">\(f(x)\)</span>和<span class="arithmatex">\(g(x)\)</span>次数不等时，等号成立（反过来不一定）</p>
+</li>
+<li>
+<p>消去律：<span class="arithmatex">\(f(x)\neq0 ,f(x)g(x)=f(x)h(x)\Rightarrow g(x)=h(x)\)</span></p>
+<blockquote>
+<p><span class="arithmatex">\(f(x)\neq0,f(x)g(x)=0\Rightarrow g(x)=0\)</span></p>
+</blockquote>
+</li>
+</ul>
+<h2 id="_5">整除<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>带余除法：对于<span class="arithmatex">\(P[x]\)</span>中任意两多项式<span class="arithmatex">\(f(x),g(x)\)</span>且<span class="arithmatex">\(g(x)\neq0\)</span>，一定存在<span class="arithmatex">\(P[x]\)</span>中的<span class="arithmatex">\(q(x),r(x)\)</span>且<span class="arithmatex">\(\partial(r(x))&lt;\partial(g(x))\)</span>使得<span class="arithmatex">\(f(x)=q(x)g(x)+r(x)\)</span>，称<span class="arithmatex">\(q(x)\)</span>商式，<span class="arithmatex">\(r(x)\)</span>余式，且<span class="arithmatex">\(q(x),r(x)\)</span>唯一。</p>
+<blockquote>
+<p>存在性用数学归纳法或者大除法证明，唯一性反证列一下等式移一下项，发现次数两边不可能等即可证出。</p>
+</blockquote>
+</li>
+<li>
+<p>对于<span class="arithmatex">\(f(x),g(x)\)</span>若存在<span class="arithmatex">\(h(x)\)</span>使得<span class="arithmatex">\(f(x)=g(x)h(x)\)</span>则称<span class="arithmatex">\(g(x)\)</span>整除<span class="arithmatex">\(f(x)\)</span>，记作<span class="arithmatex">\(g(x)|f(x)\)</span>，<span class="arithmatex">\(g(x)\)</span>为<span class="arithmatex">\(f(x)\)</span>的因式，<span class="arithmatex">\(f(x)\)</span>为<span class="arithmatex">\(g(x)\)</span>的倍式；否则<span class="arithmatex">\(g(x)\nmid f(x)\)</span>。</p>
+<blockquote>
+<p><span class="arithmatex">\(g(x)|f(x),g(x)\neq 0\iff\)</span>带余除法中<span class="arithmatex">\(r(x)=0\)</span></p>
+</blockquote>
+</li>
+<li>
+<p>传递性</p>
+</li>
+<li>
+<p>整除两式，则整除两式的线性组合</p>
+</li>
+<li>
+<p>自身整除自身，被任何非零常数整除</p>
+</li>
+<li>
+<p>两多项式相互整除则证明差一非零常数倍，称为相伴</p>
+</li>
+<li>
+<p>多项式次数小于等于其倍式（等于即是差一非零常数倍）</p>
+</li>
+<li>
+<p>任意多项式均整除零多项式</p>
+</li>
+<li>
+<p><span class="arithmatex">\(0\)</span> 不能作为因式讨论（<span class="arithmatex">\(0\mid f\)</span> 只在 <span class="arithmatex">\(f=0\)</span> 时成立且无意义）</p>
+</li>
+</ul>
+<h2 id="dx">最大公因式<span class="arithmatex">\(d(x)\)</span><a class="headerlink" href="#dx" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>两条件：为两多项式的公因式；两多项式的任一公因式为其因式。</p>
+</li>
+<li>
+<p>记<span class="arithmatex">\((f(x),g(x))\)</span></p>
+</li>
+<li>
+<p><span class="arithmatex">\((f(x),0)=f(x),(0,0)=0\)</span></p>
+</li>
+<li>
+<p>注意首一化后的最大公因式唯一（即两多项式的最大公因式相差一个非零常数倍的意义下是唯一确定的）</p>
+</li>
+<li>
+<p>可表示为<span class="arithmatex">\(u(x)f(x)+v(x)g(x)=d(x)\)</span>，注意<span class="arithmatex">\(u(x),v(x)\)</span>不唯一。</p>
+<blockquote>
+<p>反过来若存在 <span class="arithmatex">\(u(x),v(x)∈P[x]\)</span>使得 <span class="arithmatex">\(u(x)f(x)+v(x)g(x)=d(x)\)</span>，且<span class="arithmatex">\(d(x)|f(x),d(x)|g(x)\)</span>，则<span class="arithmatex">\(d(x)\)</span>为最大公因式</p>
+</blockquote>
+</li>
+<li>
+<p>辗转相除法</p>
+<p>如果有等式<span class="arithmatex">\(f(x)=q(x)g(x)+r(x)\)</span>，则<span class="arithmatex">\((f(x),g(x))=(g(x),r(x))\)</span></p>
+<p>于是可以辗转相除求解，上一条中的表示也可用这个直接逐步反代得出。</p>
+</li>
+<li>
+<p><span class="arithmatex">\((f(x),g(x))=1\)</span>代表两多项式互素<span class="arithmatex">\(\iff\)</span>存在<span class="arithmatex">\(u(x),v(x)\)</span>使得<span class="arithmatex">\(u(x)f(x)+v(x)g(x)=1\)</span></p>
+<blockquote>
+<p>互素的四大性质：</p>
+<ol>
+<li><span class="arithmatex">\((f(x),g(x))=1,f(x)|g(x)h(x)\iff f(x)|h(x)\)</span></li>
+<li><span class="arithmatex">\((f_1(x),f_2(x))=1,f_1(x)|g(x),f_2(x)|g(x)\iff f_1(x)f_2(x)|g(x)\)</span></li>
+<li><span class="arithmatex">\((f(x),g(x))=1,(f(x),h(x))=1 \iff (f(x),g(x)h(x))=1\)</span></li>
+<li><span class="arithmatex">\((f(x),g(x))=1 \iff (f^m(x),g^n(x))=1\)</span></li>
+</ol>
+</blockquote>
+</li>
+<li>
+<p>多个多项式最大公因式和两个多项式定义类似</p>
+<blockquote>
+<ul>
+<li><span class="arithmatex">\((f_1(x),\dots,f_s(x))=\big((f_1(x),\dots,f_{s-1}(x)),f_s(x)\big)\)</span>,即可用两个多项式的方法求出</li>
+<li><span class="arithmatex">\((f_1(x),\dots,f_s(x))=1\)</span>称为整体互素（不是两两互素）</li>
+</ul>
+</blockquote>
+</li>
+</ul>
+<h2 id="_6">因式分解<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>数域<span class="arithmatex">\(P\)</span>上次数大于等于1的多项式<span class="arithmatex">\(p(x)\)</span>，若不能写为两个次数小于<span class="arithmatex">\(\partial(p(x))\)</span>的两个在<span class="arithmatex">\(P[x]\)</span>的多项式的乘积，则称其不可约（否则可约）</p>
+<blockquote>
+<ul>
+<li>注意可约是相对于特定数域概念下</li>
+<li>等价说法</li>
+</ul>
+</blockquote>
+</li>
+<li>
+<p><span class="arithmatex">\(P[x]\)</span>下，一个多项式与不可约多项式只可能互素，或者是其倍式</p>
+<blockquote>
+<p>即<span class="arithmatex">\((p(x),f(x))\in\{p(x),1\}\)</span></p>
+</blockquote>
+</li>
+<li>
+<p>若不可约多项式<span class="arithmatex">\(p(x)|f(x)g(x)\)</span>，则<span class="arithmatex">\(p(x)|f(x)\)</span>，或者<span class="arithmatex">\(p(x)|g(x)\)</span></p>
+</li>
+<li>
+<p>唯一性定理：数域 <span class="arithmatex">\(P\)</span> 上每个次数 <span class="arithmatex">\(\ge1\)</span> 的多项式 <span class="arithmatex">\(f(x)\)</span> 都可以分解成 <span class="arithmatex">\(P\)</span> 上的一些不可约多项式的乘积；并且这种分解<strong>除因式的次序以及零次因式（即常数倍）外是唯一的</strong>。</p>
+</li>
+<li>
+<p>标准分解式：<span class="arithmatex">\(f(x)=cp_1^{k_1}(x)p_2^{k_2}(x)...p_s^{k_s}(x)\)</span></p>
+<blockquote>
+<p><span class="arithmatex">\(c\)</span>为首项系数，其余<span class="arithmatex">\(p_1(x),p_2(x)...\)</span>均为首一不可约多项式</p>
+</blockquote>
+</li>
+</ul>
+<h2 id="_7">重因式<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p><span class="arithmatex">\(p(x)\)</span>不可约，<span class="arithmatex">\(p^k(x)|f(x),p^{k+1}\nmid f(x),k\ge1\)</span>。当<span class="arithmatex">\(k=1\)</span>时称为单因式，<span class="arithmatex">\(k\ge 2\)</span>时称重因式（<span class="arithmatex">\(k\)</span>重因式）</p>
+</li>
+<li>
+<p>若不可约多项式 <span class="arithmatex">\(p(x)\)</span> 是 <span class="arithmatex">\(f(x)\)</span> 的 <span class="arithmatex">\(k\)</span> 重因式（<span class="arithmatex">\(k\ge1\)</span>），则 <span class="arithmatex">\(p(x)\)</span> 是 <span class="arithmatex">\(f'(x)\)</span> 的 <span class="arithmatex">\(k-1\)</span> 重因式。（特别的：当 <span class="arithmatex">\(k=1\)</span> 时，<span class="arithmatex">\(p\nmid f'\)</span>，即 <span class="arithmatex">\(p\)</span> 是 <span class="arithmatex">\(f'\)</span> 的 <span class="arithmatex">\(0\)</span> 重因式。）</p>
+<blockquote>
+<p>反向：若不可约多项式<span class="arithmatex">\(p(x)\)</span> 是 <span class="arithmatex">\(f'(x)\)</span> 的 <span class="arithmatex">\(k-1\)</span> 重因式（<span class="arithmatex">\(k\ge2\)</span>)，且<span class="arithmatex">\(p(x)|f(x)\)</span>时，则<span class="arithmatex">\(p(x)\)</span> 是 <span class="arithmatex">\(f(x)\)</span> 的 <span class="arithmatex">\(k\)</span> 重因式。</p>
+</blockquote>
+</li>
+<li>
+<p><span class="arithmatex">\((f(x),f'(x))=p_1^{k_1}(x)p_2^{k_2}(x)...p_s^{k_s}(x)\)</span>，则<span class="arithmatex">\(p_1(x)\)</span>为<span class="arithmatex">\(f(x)\)</span>的<span class="arithmatex">\(k_1+1\)</span>重因式，<span class="arithmatex">\(p_2(x)\)</span>为<span class="arithmatex">\(f(x)\)</span>的<span class="arithmatex">\(k_2+1\)</span>重因式....</p>
+<blockquote>
+<p>可用于求解重因式上</p>
+</blockquote>
+</li>
+<li>
+<p><span class="arithmatex">\(f(x)无重因式\iff (f(x),f'(x))=1\)</span></p>
+</li>
+<li>
+<p><span class="arithmatex">\(\frac{f(x)}{(f(x),f'(x))}\)</span>与<span class="arithmatex">\(f(x)\)</span>有相同的因式，但是无重因式，只有单因式（化重因式为单因式）。</p>
+</li>
+</ul>
+<h2 id="_8">多项式函数<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>余数定理</p>
+<p>用<span class="arithmatex">\((x-a)\)</span>除<span class="arithmatex">\(f(x)\)</span>得到的永远是一个常数<span class="arithmatex">\(\beta\)</span>，即<span class="arithmatex">\(f(x)=(x-a)q(x)+\beta\)</span></p>
+</li>
+<li>
+<p>因式定理（根与因式的关系）：<span class="arithmatex">\((x-a)|f(x) \iff f(x)=0\)</span></p>
+<blockquote>
+<p>重根：类比重因式的概念，可类似地给出重根的概念，<span class="arithmatex">\(a\)</span>是<span class="arithmatex">\(f(x)\)</span>的<span class="arithmatex">\(k\)</span>重根即<span class="arithmatex">\((x-a)^k|f(x),(x-a)^{k-1}\nmid f(x)\)</span>。即</p>
+<div class="arithmatex">\[
+\begin{gathered}
+a是f(x)的k重根 \iff (x-a)是f(x)的k重因式\\
+\iff f(a)=f'(a)=...=f^{(k-1)}(a)=0,而f^{(k)}(a)\neq0
+\end{gathered}
+\]</div>
+</blockquote>
+</li>
+<li>
+<p>根数定理：<span class="arithmatex">\(P[x]\)</span>上的<span class="arithmatex">\(n\)</span>次多项式函数在<span class="arithmatex">\(P\)</span>上至多有<span class="arithmatex">\(n\)</span>个根（重根按照重数算）。零多项式除外（所有数均为其根）。</p>
+</li>
+<li>
+<p>恒等定理：两个次数都不超过<span class="arithmatex">\(n\)</span>的多项式在<span class="arithmatex">\(n+1\)</span>个不同的点上取值相同，则这两个多项式相等</p>
+<blockquote>
+<p>小推论：若<span class="arithmatex">\(f(x)\)</span>在无穷多个点上取值为<span class="arithmatex">\(0\)</span>，则<span class="arithmatex">\(f(x)\)</span>为零多项式。</p>
+</blockquote>
+</li>
+</ul>
+<h2 id="_9">复系数多项式的因式分解<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p><strong>代数基本定理</strong>：每个次数大于等于1的复系数多项式在复数域上至少有一个根</p>
+<blockquote>
+<ul>
+<li>每个 <span class="arithmatex">\(n\)</span> 次（<span class="arithmatex">\(n\ge1\)</span>）复系数多项式在 <span class="arithmatex">\(\mathbb{C}[x]\)</span> 中都可分解为一次因式之积</li>
+<li><span class="arithmatex">\(n\)</span> 次复系数多项式在 <span class="arithmatex">\(\mathbb{C}\)</span> 中恰有 <span class="arithmatex">\(n\)</span> 个根（重根按重数算）</li>
+<li><span class="arithmatex">\(\mathbb{C}\)</span> 上不可约多项式恰为一次多项式</li>
+</ul>
+</blockquote>
+</li>
+<li>
+<p>对于<strong>实系数</strong>多项式来说若<span class="arithmatex">\(x\)</span>为其根，则其共轭<span class="arithmatex">\(\bar x\)</span>也为根，且重数相同（接下）（共轭根定理）（注意只是实系数，符玺书多项式无这个定理！！！）</p>
+<blockquote>
+<p>对于实系数多项式<span class="arithmatex">\(f(\bar x)=\overline{f(x)}\)</span></p>
+</blockquote>
+</li>
+</ul>
+<h2 id="_10">实系数多项式的因式分解<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>实数域上不可约多项式只有两种：</p>
+<ul>
+<li>一次多项式<span class="arithmatex">\((x-a)\)</span></li>
+<li>判别式<span class="arithmatex">\(p^2-4q&lt;0\)</span>的二次多项式<span class="arithmatex">\(x^2+px+q\)</span></li>
+</ul>
+<p>注意上述两个里的参数都是实数域</p>
+<blockquote>
+<p>原因是考虑实系数在复数域上的分解如果有非实数一定存在共轭根，共轭根平方差公式一搞就变成了实系数二次多项式，即每对共轭根的一次因式构成了每个二次因式</p>
+</blockquote>
+</li>
+<li>
+<p>奇次实系数多项式必有实根，其因式分解至少含有一个一次因式</p>
+</li>
+</ul>
+<h2 id="_11">有理系数多项式<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>以下均对于有理系数多项式来说</p>
+</li>
+<li>
+<p>本原多项式：多项式中各系数互素</p>
+<p>任意非零有理系数多项式均可化为本原多项式（提出一个有理数出来即可），下述方法针对本原多项式</p>
+</li>
+<li>
+<p>高斯引理：两个本原多项式的乘积依旧是本原多项式</p>
+</li>
+<li>
+<p>整系数多项式能被分解为两个次数较低的有理系数多项式<span class="arithmatex">\(\iff\)</span>整系数多项式能被分解为两个次数较低的整系数多项式</p>
+</li>
+<li>
+<p><span class="arithmatex">\(f(x),g(x)\)</span>整系数多项式，<span class="arithmatex">\(g(x)\)</span>为本原多项式，若<span class="arithmatex">\(f(x)=g(x)h(x)\)</span>,<span class="arithmatex">\(h(x)\)</span>为有理系数多项式，则<span class="arithmatex">\(h(x)\)</span>为整系数多项式</p>
+</li>
+<li>
+<p>有理根定理：<span class="arithmatex">\((x-\frac{p}{q})|f(x)\to p|a_0,q|a_n\)</span></p>
+</li>
+<li>
+<p>艾森斯坦（Eisenstein）判别法</p>
+<p>设 <span class="arithmatex">\(f(x)=a_nx^n+a_{n-1}x^{n-1}+\cdots+a_0\)</span> 是整系数多项式（<span class="arithmatex">\(n\ge1\)</span>）。若存在<strong>素数</strong> <span class="arithmatex">\(p\)</span> 使得</p>
+<div class="arithmatex">\[
+p\nmid a_n,\qquad p\mid a_i\ (i=0,1,\dots,n-1),\qquad p^2\nmid a_0,
+\]</div>
+<p>则 <span class="arithmatex">\(f(x)\)</span> 在有理数域上<strong>不可约</strong>。</p>
+<blockquote>
+<p>平移小技巧，<span class="arithmatex">\(f(x)不可约 \iff f(ax+b)不可约\)</span></p>
+<p>常用于把一般多项式变成可用艾森斯坦的形式。</p>
+</blockquote>
+</li>
+</ul>
+<h2 id="_12">单位根<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h2>
+<div class="arithmatex">\[
+x^n=1 的根：
+x=e^{\frac{2\pi k}{n}i }
+\]</div>
+<p>注意欧拉公式为</p>
+<div class="arithmatex">\[
+e^{i\theta}=\cos \theta+i\sin \theta
+\]</div>
+<p>相当于给单位圆分出了<span class="arithmatex">\(n\)</span>个向量（均分<span class="arithmatex">\(n\)</span>）</p>
+<blockquote>
+<p>原因：复数相乘结果是模长相乘，<strong>辐角</strong>相加</p>
+</blockquote>
+<h2 id="_13">综合除法<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h2>
+<p>用于计算<span class="arithmatex">\((x-a)\)</span>除一个多项式后得到的商式，具体方法为系数依次写出，然后第一个直接留，然后依次乘上<span class="arithmatex">\(a\)</span>到下一位的下面，下一位加上这个值留下，以此类推，最后一位留的常数为余数。</p>
+<blockquote>
+<p>多次做综合除法可以得到<span class="arithmatex">\((x-a)\)</span>的幂次展开之和</p>
+</blockquote>
+<h2 id="_14">一些常用公式<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>绝对值的三角不等式</p>
+</li>
+<li>
+<p>和差化积/积化和差</p>
+<p>同名相乘的二倍值为cos(A-B)与cos(A+B)的和或差</p>
+<p>异名相乘的二倍值为sin(A+B)与sin(A-B)的和或差</p>
+<p>注意这里的和差取决于是否与A的名一样</p>
+</li>
+</ul>
+<h1 id="_15">第二章<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h1>
+<h1 id="_16">排列性质<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h1>
+<ul>
+<li>
+<p>当<span class="arithmatex">\(n\ge 2\)</span>时，<span class="arithmatex">\(n\)</span>级排列奇排列（逆序数奇）和偶排列（逆序数偶）的个数相同（交换首二项，一一对应双射）</p>
+</li>
+<li>
+<p>一次<strong>对换</strong>（交换两数位置）后排列的奇偶性改变：</p>
+<p><span class="arithmatex">\(相邻交换改变\to 两数交换即先交换t次，再反向交换t-1次\to 奇偶性改变\)</span></p>
+</li>
+</ul>
+<h2 id="_17">一些概念<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p><span class="arithmatex">\(a_{ij}\)</span>称为矩阵的<strong><span class="arithmatex">\((i,j)\)</span>元素</strong>，简称<strong>元</strong>，<span class="arithmatex">\(i\)</span>为<strong>行指标</strong>，<span class="arithmatex">\(j\)</span>为<strong>列指标</strong></p>
+</li>
+<li>
+<p>当一个矩阵元素均为数域<span class="arithmatex">\(P\)</span>中时，称为一<strong>数域<span class="arithmatex">\(P\)</span>上的矩阵</strong></p>
+</li>
+<li>
+<p><span class="arithmatex">\(n\times n\)</span>矩阵称为<span class="arithmatex">\(n\)</span>阶方阵，方阵可定义行列式，其行列式称为<span class="arithmatex">\(n\)</span>阶行列式</p>
+</li>
+<li>
+<p>方阵的主对角线从左上到右下</p>
+</li>
+<li>
+<p>初等行变换：两行交换；一行任意倍数加到另外一行；某一非零常数乘上一整行</p>
+<blockquote>
+<p>初等列变换定义类似</p>
+</blockquote>
+</li>
+<li>
+<p>行阶梯矩阵：每一行第一个非零元素之前的元素的下方均为0，第一个非零元素下方的元素也要全为0</p>
+<blockquote>
+<p>列阶梯矩阵概念类似</p>
+</blockquote>
+</li>
+<li>
+<p>行最简矩阵：主元为1且于左，且主元所在列除主元外全为0（只进行初等行变换变换后的行最简矩阵唯一）</p>
+<blockquote>
+<p>列最简矩阵定义类似</p>
+</blockquote>
+</li>
+<li>
+<p>标准矩阵：只有主元为1，且于左上</p>
+</li>
+</ul>
+<h2 id="_18">行列式基本性质<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>转置行列式不变</p>
+</li>
+<li>
+<p>可提某一行（列）的公因子于外</p>
+</li>
+<li>
+<p>可以提某一列（行）的和变成两个只有这一行（列）不同的行列式：</p>
+<div class="arithmatex">\[
+\begin{vmatrix}a_{11}&amp;\cdots&amp;a_{1n}\\ \vdots&amp;&amp;\vdots\\ b_{i1}+c_{i1}&amp;\cdots&amp;b_{in}+c_{in}\\ \vdots&amp;&amp;\vdots\\a_{n1}&amp;\cdots&amp;a_{nn}\end{vmatrix}
+=\begin{vmatrix}\cdots b_{i\cdot}\cdots\end{vmatrix}+\begin{vmatrix}\cdots c_{i\cdot}\cdots\end{vmatrix}.
+\]</div>
+</li>
+<li>
+<p>交换任意两行（行）位置，行列式的值变号</p>
+</li>
+<li>
+<p>一行（列）的任意倍加到另外一行（列）行列式值不变</p>
+</li>
+<li>
+<p>有0行行列式值为零<span class="arithmatex">\(\to\)</span>有相同行（列）行列式值为0</p>
+</li>
+</ul>
+<h2 id="_19">克拉默法则<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>系数矩阵的行列式为<span class="arithmatex">\(D\)</span>,系数矩阵的第<span class="arithmatex">\(i\)</span>列被等式右边的常数项<span class="arithmatex">\(b_1...b_n\)</span>替代后的矩阵行列式为<span class="arithmatex">\(D_i\)</span>，则只有当<span class="arithmatex">\(D\neq 0\)</span>时有解且解唯一（为0时无穷解或无解），而各解为：</p>
+<div class="arithmatex">\[
+x_1=\frac{D_1}{D},x_2=\frac{D_2}{D},...x_i=\frac{D_i}{D}...x_n=\frac{D_n}{D}
+\]</div>
+</li>
+<li>
+<p>当<span class="arithmatex">\(b_1=b_2=...=b_n=0\)</span>时，称这时候的方程组为<strong>齐次线性方程组</strong>，全0总为一种可能的解，<span class="arithmatex">\(D\neq0\)</span>时解唯一只有全0，当<span class="arithmatex">\(D=0\)</span>时解才不唯一，有非零解</p>
+</li>
+</ul>
+<h2 id="_20">余子式/代数余子式<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h2>
+<ul>
+<li>余子式：<span class="arithmatex">\(a_{ij}\)</span>的余子式为去掉第<span class="arithmatex">\(i\)</span>行，第<span class="arithmatex">\(j\)</span>列后剩下的矩阵行列式，记作<span class="arithmatex">\(M_{ij}\)</span></li>
+<li>
+<p>代数余子式：<span class="arithmatex">\(A_{ij}=(-1)^{i+j}M_{ij}\)</span></p>
+</li>
+<li>
+<p>按照一行一列展开，即可拆成一行（列）中各值乘上它的代数余子式后相加的和</p>
+</li>
+<li>
+<p><span class="arithmatex">\(b_1A_{i1}+b_2A_{i2}+....b_nA_{in}\)</span>的值等于将<span class="arithmatex">\(b_1...b_n\)</span>代替第<span class="arithmatex">\(i\)</span>行后得到的矩阵的行列式</p>
+<blockquote>
+<p>更进一步：如<span class="arithmatex">\(b_1...b_n\)</span>值等于另外矩阵另外一行<span class="arithmatex">\(a_{j1}...a_{jn}\)</span>中的值，则这个和为0（相当于是一个两行相等的矩阵的行列式）</p>
+<ul>
+<li>对于列上述同理</li>
+</ul>
+</blockquote>
+</li>
+</ul>
+<h2 id="_21">行列式计算性质<a class="headerlink" href="#_21" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>范德蒙德行列式</p>
+<div class="arithmatex">\[
+V_n=\begin{vmatrix}1&amp;1&amp;\cdots&amp;1\\ a_1&amp;a_2&amp;\cdots&amp;a_n\\ a_1^2&amp;a_2^2&amp;\cdots&amp;a_n^2\\ \vdots&amp;\vdots&amp;&amp;\vdots\\ a_1^{n-1}&amp;a_2^{n-1}&amp;\cdots&amp;a_n^{n-1}\end{vmatrix}=\prod_{1\le i&lt;j\le n}(a_j-a_i).
+\]</div>
+<p>即每一列（行）都是从<span class="arithmatex">\(a_i^0\)</span>开始到<span class="arithmatex">\(a_i^{n-1}\)</span>的行列式的值为所有的<span class="arithmatex">\(a_j-a_i\)</span>的值的乘积（注意是大索引值减小索引值）。</p>
+</li>
+<li>
+<p>分块矩阵的行列式(A,B为方阵，0为全零矩阵，C为全零矩阵，注意长宽与A,B适应)</p>
+<div class="arithmatex">\[
+\begin{vmatrix}
+A &amp;0\\
+C &amp; B
+\end{vmatrix}
+=|A||B|
+\]</div>
+</li>
+<li>
+<p>整体加</p>
+<div class="arithmatex">\[
+\begin{gathered}
+|A+b|=|A|+b\sum_{i,j}A_{ij}\\
+A_{ij}为代数余子式
+\end{gathered}
+\]</div>
+</li>
+<li>
+<p>加边，化爪，递推，三对角....</p>
+</li>
+</ul>
+<h1 id="_22">第三章<a class="headerlink" href="#_22" title="Permanent link">&para;</a></h1>
+<h2 id="_23">高斯消元<a class="headerlink" href="#_23" title="Permanent link">&para;</a></h2>
+<p>待</p>
+<h2 id="n"><span class="arithmatex">\(n\)</span>维向量空间<a class="headerlink" href="#n" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p><strong>定义</strong>：数域 <span class="arithmatex">\(P\)</span> 上 <span class="arithmatex">\(n\)</span> 个数组成的有序数组</p>
+<div class="arithmatex">\[
+\alpha=\begin{pmatrix}a_1\\a_2\\ \vdots\\ a_n\end{pmatrix}
+\]</div>
+<p>称为 <span class="arithmatex">\(P\)</span> 上的一个 <strong><span class="arithmatex">\(n\)</span> 维向量</strong>，<span class="arithmatex">\(a_i\)</span> 称为第 <span class="arithmatex">\(i\)</span> 个分量。全体 <span class="arithmatex">\(n\)</span> 维向量记作 <span class="arithmatex">\(P^n\)</span>。</p>
+<p>注意有行向量和列向量之分，现在展示的是列向量</p>
+</li>
+<li>
+<p>运算</p>
+<ul>
+<li>加法</li>
+<li>数乘</li>
+<li>八条运算律：略</li>
+</ul>
+</li>
+</ul>
+<h2 id="_24">线性相关<a class="headerlink" href="#_24" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>线性组合/线性表出</p>
+<ul>
+<li><span class="arithmatex">\(k_1\vec\alpha_1+k_2\vec\alpha_2+...+k_s\vec\alpha_s\)</span>为<span class="arithmatex">\(\vec\alpha_1,\vec\alpha_2...\vec\alpha_s\)</span>的一个<strong>线性组合</strong></li>
+<li>若<span class="arithmatex">\(\vec\beta\)</span>可被表示为<span class="arithmatex">\(\vec\alpha_1,\vec\alpha_2...\vec\alpha_s\)</span>一个线性组合，则称其可由<span class="arithmatex">\(\vec\alpha_1,\vec\alpha_2...\vec\alpha_s\)</span><strong>线性表出</strong></li>
+<li>零向量为任一向量组的线性组合</li>
+<li>一个向量组<span class="arithmatex">\(\{\vec\alpha_i\}\)</span>中每一个向量都可被向量组<span class="arithmatex">\(\{\vec\beta_i\}\)</span>线性表出，则称<span class="arithmatex">\(\{\vec\alpha_i\}\)</span>可被<span class="arithmatex">\(\{\vec\beta_i\}\)</span><strong>线性表出</strong></li>
+</ul>
+</li>
+<li>
+<p><span class="arithmatex">\(n\)</span>维单位向量</p>
+<p>形如<span class="arithmatex">\((0,0...0,1,0...0,0)\)</span>的<span class="arithmatex">\(n\)</span>维向量（一个量为1，其余均为0）</p>
+</li>
+<li>
+<p>等价：两个向量组互相可以线性表出，则称两向量组等价</p>
+<ul>
+<li>自反：<span class="arithmatex">\(\{\vec\alpha_i\}\)</span>与<span class="arithmatex">\(\{\vec\alpha_i \}\)</span>等价</li>
+<li>对称：<span class="arithmatex">\(\{\vec\alpha_i\}\)</span>与<span class="arithmatex">\(\{\vec\beta_i \}\)</span>等价，则<span class="arithmatex">\(\{\vec\beta_i\}\)</span>与<span class="arithmatex">\(\{\vec\alpha_i \}\)</span>等价</li>
+<li>传递：<span class="arithmatex">\(\{\vec\alpha_i\}\)</span>与<span class="arithmatex">\(\{\vec\beta_i \}\)</span>等价，且<span class="arithmatex">\(\{\vec\beta_i\}\)</span>与<span class="arithmatex">\(\{\vec\gamma_i \}\)</span>等价，则<span class="arithmatex">\(\{\vec\alpha_i\}\)</span>与<span class="arithmatex">\(\{\vec\gamma_i \}\)</span>等价</li>
+<li>注意线性表出仅具有自反和传递两种性质</li>
+</ul>
+</li>
+<li>
+<p>线性相关的两个定义（这两个定义本质等价</p>
+<ul>
+<li>
+<p>一个向量组中一个向量可被向量组其余的的向量线性表出</p>
+</li>
+<li>
+<p>数域<span class="arithmatex">\(P\)</span>中有不全为0的数<span class="arithmatex">\(k_1,k_2...k_s\)</span>使得：</p>
+<div class="arithmatex">\[
+k_1\vec\alpha_1+k_2\vec\alpha_2+...+k_s\vec\alpha_s=\vec0
+\]</div>
+</li>
+</ul>
+</li>
+<li>
+<p>线性无关:</p>
+<ul>
+<li>数域<span class="arithmatex">\(P\)</span>中没有不全为0的数<span class="arithmatex">\(k_1,k_2...k_s\)</span>使得：</li>
+</ul>
+<div class="arithmatex">\[
+k_1\vec\alpha_1+k_2\vec\alpha_2+...+k_s\vec\alpha_s=\vec0
+\]</div>
+<ul>
+<li>本质可以化为<span class="arithmatex">\(n\)</span>个方程，然后用消元法判断是否只有非零解即可</li>
+</ul>
+</li>
+<li>
+<p>性质：线性无关的向量组增加一维依然线性无关，线性相关的向量组增加一个向量依然线性相关</p>
+</li>
+<li>
+<p>关于线性表出的一些性质</p>
+<ul>
+<li>如果含有<span class="arithmatex">\(r\)</span>个向量的向量组<span class="arithmatex">\(\{\vec\alpha_i \}\)</span>可被含有<span class="arithmatex">\(s\)</span>个向量的向量组<span class="arithmatex">\(\{\vec\beta_i \}\)</span>线性表出，且<span class="arithmatex">\(r&gt;s\)</span>，则向量组<span class="arithmatex">\(\{\vec\alpha_i \}\)</span>必定线性相关</li>
+<li>如果含有<span class="arithmatex">\(r\)</span>个向量的向量组<span class="arithmatex">\(\{\vec\alpha_i \}\)</span>可被含有<span class="arithmatex">\(s\)</span>个向量的向量组<span class="arithmatex">\(\{\vec\beta_i \}\)</span>线性表出，且向量组<span class="arithmatex">\(\{\vec\alpha_i \}\)</span>线性无关，则<span class="arithmatex">\(r\le s\)</span></li>
+<li><span class="arithmatex">\(n+1\)</span>个<span class="arithmatex">\(n\)</span>维向量构成的向量组必定线性相关（考虑被<span class="arithmatex">\(n\)</span>维单位向量线性表出）</li>
+<li>两线性无关向量组如果等价了话则含有相同数量的向量数</li>
+</ul>
+</li>
+<li>
+<p>极大线性无关组：一向量组中的极大线性无关的子向量组，再增加任一向量组中的其它向量（如果还有了话）便会使其线性相关</p>
+<ul>
+<li>不唯一，一向量组的极大线性无关组含有相同数量的向量</li>
+<li>一向量组与其极大线性无关组都等价</li>
+</ul>
+</li>
+<li>
+<p>向量组的秩：一向量组的极大线性无关组所包含的向量的数量</p>
+<ul>
+<li>一向量组线性无关充要条件：向量数量等于其秩</li>
+<li>等价的向量组秩相等（注意反过来不一定）</li>
+<li>一个向量组（秩为<span class="arithmatex">\(r\)</span>）可被另一向量组（秩为<span class="arithmatex">\(s\)</span>）线性表出，则<span class="arithmatex">\(r\le s\)</span></li>
+</ul>
+</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/comments.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>

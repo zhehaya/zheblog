@@ -1,0 +1,2732 @@
+
+<!doctype html>
+<html lang="zh" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+      
+      
+        <link rel="canonical" href="https://zhehaya.cloud/math-note/%E8%A7%A3%E6%9E%90%E5%87%A0%E4%BD%95/">
+      
+      
+        <link rel="prev" href="../%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/">
+      
+      
+        <link rel="next" href="../%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../image/头像.svg">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+    
+    
+      
+        <title>解析几何 - zhehaya blog</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="../../stylesheets/extra.css">
+    
+      <link rel="stylesheet" href="../../stylesheets/comments.css">
+    
+      <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.1.0/style.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          跳转至
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="页眉">
+    <a href="../.." title="zhehaya blog" class="md-header__button md-logo" aria-label="zhehaya blog" data-md-component="logo">
+      
+  <img src="../../image/头像.svg" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            zhehaya blog
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              解析几何
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-hidden="true"  type="radio" name="__palette" id="__palette_0">
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="搜索" placeholder="搜索" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="查找">
+        
+        <button type="reset" class="md-search__icon md-icon" title="清空当前内容" aria-label="清空当前内容" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            正在初始化搜索引擎
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+      <div class="md-header__source">
+        <a href="https://github.com/zhehaya/zheblog" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+      </div>
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="标签" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../.." class="md-tabs__link">
+        
+  
+  
+    
+  
+  首页
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../OI%E7%AC%94%E8%AE%B0/" class="md-tabs__link">
+          
+  
+  
+  OI笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../algorithm-competition/" class="md-tabs__link">
+          
+  
+  
+  算法竞赛
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/" class="md-tabs__link">
+          
+  
+  
+  大学数学笔记
+
+        </a>
+      </li>
+    
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="导航栏" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="zhehaya blog" class="md-nav__button md-logo" aria-label="zhehaya blog" data-md-component="logo">
+      
+  <img src="../../image/头像.svg" alt="logo">
+
+    </a>
+    zhehaya blog
+  </label>
+  
+    <div class="md-nav__source">
+      <a href="https://github.com/zhehaya/zheblog" title="前往仓库" class="md-source" data-md-component="source">
+  <div class="md-source__icon md-icon">
+    
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--! Font Awesome Free 7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License) Copyright 2025 Fonticons, Inc.--><path d="M439.6 236.1 244 40.5c-5.4-5.5-12.8-8.5-20.4-8.5s-15 3-20.4 8.4L162.5 81l51.5 51.5c27.1-9.1 52.7 16.8 43.4 43.7l49.7 49.7c34.2-11.8 61.2 31 35.5 56.7-26.5 26.5-70.2-2.9-56-37.3L240.3 199v121.9c25.3 12.5 22.3 41.8 9.1 55-6.4 6.4-15.2 10.1-24.3 10.1s-17.8-3.6-24.3-10.1c-17.6-17.6-11.1-46.9 11.2-56v-123c-20.8-8.5-24.6-30.7-18.6-45L142.6 101 8.5 235.1C3 240.6 0 247.9 0 255.5s3 15 8.5 20.4l195.6 195.7c5.4 5.4 12.7 8.4 20.4 8.4s15-3 20.4-8.4l194.7-194.7c5.4-5.4 8.4-12.8 8.4-20.4s-3-15-8.4-20.4"/></svg>
+  </div>
+  <div class="md-source__repository">
+    GitHub
+  </div>
+</a>
+    </div>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    首页
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OI笔记
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    OI笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    OI笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/10.14%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    10.14模拟赛总结
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/2.22%E6%80%BB%E7%BB%93%26%E5%8F%8D%E6%80%9D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.22总结&amp;反思
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/2.23%E6%80%BB%E7%BB%93%26%E5%8F%8D%E6%80%9D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.23总结&反思
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/2.24%E6%80%BB%E7%BB%93%26%E5%8F%8D%E6%80%9D%28%E9%99%84%E5%8A%A0%E4%B9%8B%E5%90%8E%E8%AE%A1%E5%88%92/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2.24总结&反思(附加之后计划
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/8.6%E6%A8%A1%E6%8B%9F%E8%B5%9B%E6%80%BB%E7%BB%93/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.6模拟赛总结
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/8.8%E8%B6%A3%E9%A2%98%E6%9D%82%E9%A2%98%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    8.8趣题杂题学习笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/NOI%202016%20%E5%BE%AA%E7%8E%AF%E4%B9%8B%E7%BE%8E/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    T574434 入穿入烂
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/P10977%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P10977笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/P7831%E8%AE%B0%E5%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P1781记录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%5BAGC019F%5D%20Yes%20or%20No/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    [AGC019F] Yes or No
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/csps%E5%88%9D%E8%B5%9B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CSP-S初赛复习
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/trick%E8%AE%B0%E5%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    trick记录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%8D%9A%E5%BC%88%E8%AE%BA%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    博弈论学习笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%8F%8D%E6%80%9D10.15/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    反思10.15
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%9B%BD%E5%BA%86day1%E8%A1%A5%E9%A2%98/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    国庆day1补题
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%A4%B1%E6%84%8F/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    失意
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E5%AE%B9%E6%96%A5%E5%92%8C%E5%8F%8D%E6%BC%94/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    容斥和反演
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E6%9C%9F%E6%9C%9B%E4%B8%8E%E6%A6%82%E7%8E%87%E8%AE%B0%E5%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    期望与概率记录
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E6%9E%84%E9%80%A0%E9%A2%98%E5%AD%A6%E4%B9%A0%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    构造题学习笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E7%9C%81%E9%80%89%E5%A4%87%E8%80%83%E8%AE%B0%E5%BD%95/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    省选备考记录（12月15号始
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E7%BB%84%E5%90%88%E6%95%B0%E5%AD%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    组合数学
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E7%BD%91%E7%BB%9C%E6%B5%81%E6%9D%82%E7%AC%94%E8%AE%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网络流杂笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E8%AF%A5%E6%B3%A8%E6%84%8F%E7%9A%84%E5%9F%BA%E7%A1%80/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    该注意的基础
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E9%A2%98%E7%9B%AE/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    不一样的询问
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../OI%E7%AC%94%E8%AE%B0/%E9%A2%98%E7%9B%AE%E8%AE%B0%E5%BD%95%EF%BC%88%E5%B7%B2%E5%AE%8C%E7%BB%93/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法&amp;题目&amp;trick&amp;重要点记录（十月初始）（持续更新(已完结
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法竞赛
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    算法竞赛
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    算法竞赛
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/misc/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    杂记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/template/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ACM板子
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_4" id="__nav_3_4_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    语言-算法理解
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    语言-算法理解
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/Hall/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    霍尔定理
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/catalan-ideas/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    卡特兰数类似物的几何思想
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/connectde-component/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    连通性相关内容
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/flow/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    网络流杂记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/inversion-properties/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    逆序对的性质
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/linear-basis/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    线性基
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/shortest-paths-spanning-trees/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    最短路和生成树算法的证明
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/string/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    字符串算法学习笔记
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/%E7%A4%BA%E4%BE%8B/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    示例
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/Languages-Algorithms/%E9%87%8D%E8%BD%BD%E8%BF%90%E7%AE%97%E7%AC%A6/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    重载运算符
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+    
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_5" id="__nav_3_5_label" tabindex="0">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    题目理解
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    题目理解
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/problem/2026ICPConline1A/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    2026ICPConline1A
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/problem/CF2244D/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    CF2244D
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/problem/P1950/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P1950
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../algorithm-competition/problem/P4653/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    P4653
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+      
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_4" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    大学数学笔记
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    大学数学笔记
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E6%95%B0%E5%AD%A6%E5%88%86%E6%9E%90/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    数学分析
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    解析几何
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../%E9%AB%98%E7%AD%89%E4%BB%A3%E6%95%B0/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    高等代数
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="目录">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+  
+  
+
+
+<h1 id="_1">解析几何<a class="headerlink" href="#_1" title="Permanent link">&para;</a></h1>
+<h1 id="_2">第一章<a class="headerlink" href="#_2" title="Permanent link">&para;</a></h1>
+<h2 id="_3">标架<a class="headerlink" href="#_3" title="Permanent link">&para;</a></h2>
+<p>定点<span class="arithmatex">\(O\)</span>和三个不共面有序向量<span class="arithmatex">\(\vec{e_1},\vec{e_2},\vec{e_3}\)</span>的全体称为空间中的一个<strong>标架</strong>，记为<span class="arithmatex">\(\{O;\vec{e_1},\vec{e_2},\vec{e_3}\}\)</span>，<span class="arithmatex">\(O\)</span>是<strong>原点</strong>，<span class="arithmatex">\(\vec{e_1},\vec{e_2},\vec{e_3}\)</span>是<strong>坐标向量（基向量）</strong></p>
+<p><strong>笛卡尔标架</strong>：<span class="arithmatex">\(\vec{e_1},\vec{e_2},\vec{e_3}\)</span>为单位向量（笛卡尔坐标系）</p>
+<p><strong>笛卡尔直角标架</strong>：在笛卡尔标架基础下<span class="arithmatex">\(\vec{e_1},\vec{e_2},\vec{e_3}\)</span>两两相互垂直（简称<strong>直角标架</strong>）（直角坐标系）</p>
+<p><strong>仿射标架</strong>：一般的标架（放射坐标系）</p>
+<p><strong>右旋标架（右手标架）</strong>：以<span class="arithmatex">\(\vec{e_3}\)</span>向上，<span class="arithmatex">\(\vec{e_1}\)</span>向右旋转到达<span class="arithmatex">\(\vec{e_2}\)</span>；右手拇指，食指，中指对应<span class="arithmatex">\(\vec{e_1},\vec{e_2},\vec{e_3}\)</span></p>
+<p><strong>左旋标架（左手标架）</strong>：向左旋转，左手各指对应</p>
+<p>一般采用<strong>空间右手直角坐标系</strong></p>
+<h2 id="_4">坐标概念<a class="headerlink" href="#_4" title="Permanent link">&para;</a></h2>
+<p><strong>卦限</strong>：空间分为八大卦限，<span class="arithmatex">\(z&gt;0\)</span>上方第几和平面象限的第几叫法一样，下方则加四即可</p>
+<p><span class="arithmatex">\(\vec{OP}\)</span>称为点<span class="arithmatex">\(P\)</span>的<strong>向径（位置向量）</strong>，向径关于标架的分量<span class="arithmatex">\(x,y,z\)</span>称为点<span class="arithmatex">\(P\)</span>的坐标，记<span class="arithmatex">\(P(x,y,z)\)</span></p>
+<p><strong>坐标系</strong>：取定标架后，空间<strong>全体向量</strong>（或<strong>全体点</strong>）和全体有序三数组<span class="arithmatex">\((x,y,z)\)</span>之间建立一一对应，这种一一对应的关系称为空间的一个<strong>坐标系</strong>。</p>
+<h2 id="_5">一些公式<a class="headerlink" href="#_5" title="Permanent link">&para;</a></h2>
+<p><strong>线段的定比分点</strong>：</p>
+<p>点<span class="arithmatex">\(M\)</span>分有向线段<span class="arithmatex">\(\overrightarrow{M_1M_2}\)</span>成定比<span class="arithmatex">\(\lambda\)</span>（<span class="arithmatex">\(\overrightarrow{M_1M}=\lambda\overrightarrow{MM_2}\)</span>）：</p>
+<div class="arithmatex">\[
+\overrightarrow{OM}=\frac{\overrightarrow{OM_1}+\overrightarrow{OM_2}}{1+\lambda}
+\]</div>
+<p>占前整个线段的前几分之几就是乘上几分之几。</p>
+<p><strong>三角形重心</strong>：</p>
+<p><span class="arithmatex">\(G\left(\frac{x_1+x_2+x_3}{3},\ \frac{y_1+y_2+y_3}{3},\ \frac{z_1+z_2+z_3}{3}\right)\)</span></p>
+<h2 id="_6">对称点<a class="headerlink" href="#_6" title="Permanent link">&para;</a></h2>
+<p>关于某坐标面对称（如<span class="arithmatex">\(xOy\)</span>）：关于哪一面，此面两坐标不变，另一坐标变号</p>
+<p>关于某坐标轴对称（如<span class="arithmatex">\(x\)</span>轴）：关于哪轴，哪轴坐标不变，其余变号</p>
+<p>关于原点对称：全部变号</p>
+<h2 id="_7">射影<a class="headerlink" href="#_7" title="Permanent link">&para;</a></h2>
+<p><strong>点</strong>：对于轴<span class="arithmatex">\(l\)</span>,做过<span class="arithmatex">\(A\)</span>且与轴垂直的平面，该平面与轴<span class="arithmatex">\(l\)</span>相交的点为<span class="arithmatex">\(A\)</span>的<strong>射影</strong></p>
+<p><strong>射影向量</strong>：<span class="arithmatex">\(A,B\)</span>在轴<span class="arithmatex">\(l\)</span>的射影分别为<span class="arithmatex">\(A',B'\)</span>,则<span class="arithmatex">\(\overrightarrow{AB}\)</span>在轴<span class="arithmatex">\(l\)</span>上的射影向量为<span class="arithmatex">\(\overrightarrow{A'B'}\)</span>，记做 <span class="arithmatex">\(射影向量_l\overrightarrow{AB}\)</span>.</p>
+<p><strong>射影</strong>：记和<span class="arithmatex">\(l\)</span>同方向（正方向）的单位向量为<span class="arithmatex">\(\vec{e_l}\)</span>，则</p>
+<div class="arithmatex">\[
+射影向量_l\overrightarrow{AB}=x\vec{e_l}
+\]</div>
+<p>于是定义</p>
+<div class="arithmatex">\[
+射影_l\overrightarrow{AB}=x
+\]</div>
+<p>一些性质：</p>
+<div class="arithmatex">\[
+射影_l\vec{a}=|\vec{a}|\cos\theta
+\]</div>
+<div class="arithmatex">\[
+射影_l(\vec{a}+\vec{b})=射影_l\vec{a}+射影_l\vec{b}
+\]</div>
+<div class="arithmatex">\[
+射影_l\overrightarrow{\lambda a}=\lambda射影_l\vec{a}
+\]</div>
+<p><strong>射影和数量积</strong>：<span class="arithmatex">\(射影_l\overrightarrow{\lambda a}=\vec{a}\cdot\vec{e_l}\)</span></p>
+<p><strong>直角坐标系下的性质</strong>：向量的坐标等于射影。</p>
+<h2 id="_8">方向余弦<a class="headerlink" href="#_8" title="Permanent link">&para;</a></h2>
+<p><span class="arithmatex">\(\alpha,\beta,\gamma\)</span>为<span class="arithmatex">\(\vec{a}\)</span>和三坐标轴正方向的夹角（<strong>方向角</strong>），则</p>
+<div class="arithmatex">\[
+\cos^2\alpha+\cos^2\beta+\cos^2\beta=1
+\]</div>
+<p><span class="arithmatex">\(\vec{a_0}=\{\cos\alpha,\cos\beta,\cos\gamma\}\)</span>,即为<span class="arithmatex">\(\vec{a}\)</span>对应的单位向量。</p>
+<h2 id="_9">数量积（数性积，内积）<a class="headerlink" href="#_9" title="Permanent link">&para;</a></h2>
+<p><strong>定义</strong>：</p>
+<div class="arithmatex">\[
+\vec{a}\cdot \vec{b}=|\vec{a}||\vec{b}|\cos\angle(\vec{a},\vec{b})
+\]</div>
+<p><strong>射影和数量积</strong>：</p>
+<div class="arithmatex">\[
+射影_{\vec{a}}\vec{b}=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}|}
+\]</div>
+<p><strong>角度</strong>：</p>
+<div class="arithmatex">\[
+\cos \theta=\frac{\vec{a}\cdot\vec{b}}{|\vec{a}||\vec{b}|}
+\]</div>
+<p><strong>推论</strong>：</p>
+<ul>
+<li>
+<p><strong>柯西–施瓦茨不等式</strong>：<span class="arithmatex">\((\vec{a}\cdot\vec{b})^2\le|\vec{a}|^2|\vec{b}|^2\)</span>，即</p>
+<div class="arithmatex">\[
+(a_1b_1+a_2b_2+a_3b_3)^2\le(a_1^2+a_2^2+a_3^2)(b_1^2+b_2^2+b_3^2)
+\]</div>
+</li>
+<li>
+<p><strong>极化恒等式</strong>：<span class="arithmatex">\(\vec{a}\cdot\vec{b}=\frac14\left(|\vec{a}+\vec{b}|^2-|\vec{a}-\vec{b}|^2\right)\)</span></p>
+</li>
+<li><strong>余弦定理</strong>：<span class="arithmatex">\(|\vec{a}-\vec{b}|^2=|\vec{a}|^2+|\vec{b}|^2-2|\vec{a}||\vec{b}|\cos\theta\)</span>（由此可得余弦定理、勾股定理）</li>
+<li>求夹角、求投影、证垂直、求 <span class="arithmatex">\(|\vec{a}+t\vec{b}|\)</span> 的最小值（配成 <span class="arithmatex">\(t\)</span> 的二次函数）</li>
+<li>典型练习：已知 <span class="arithmatex">\(|\vec{a}|=3,\ |\vec{b}|=4,\ \angle(\vec{a},\vec{b})=\frac{\pi}{3}\)</span>，求 <span class="arithmatex">\(\vec{a}\cdot\vec{b}\)</span>、<span class="arithmatex">\(|\vec{a}+\vec{b}|\)</span>、<span class="arithmatex">\(\vec{a}\)</span> 在 <span class="arithmatex">\(\vec{b}\)</span> 上的射影、<span class="arithmatex">\(\angle(\vec{a}+\vec{b},\vec{a})\)</span> 等。</li>
+</ul>
+<h2 id="_10">向量积（矢性积，外积）<a class="headerlink" href="#_10" title="Permanent link">&para;</a></h2>
+<p><strong>定义</strong>：
+<span class="arithmatex">\(\vec{c}=\vec{a}\times\vec{b}\)</span>规定：</p>
+<ul>
+<li><span class="arithmatex">\(|\vec{c}|=|\vec{a}||\vec{b}|\sin\theta\)</span></li>
+<li><span class="arithmatex">\(\vec{c}\perp\vec{a}\)</span>且<span class="arithmatex">\(\vec{c}\perp\vec{b}\)</span></li>
+<li><span class="arithmatex">\(\vec{a},\vec{b},\vec{c}\)</span>构成右手系</li>
+</ul>
+<p>若<span class="arithmatex">\(\vec{a}\parallel\vec{b}\)</span>,则<span class="arithmatex">\(\vec{a}\times\vec{b}=\vec{0}\)</span></p>
+<p><strong>性质</strong></p>
+<ol>
+<li><span class="arithmatex">\(\vec{a}\times\vec{b}=-\vec{b}\times\vec{a}\)</span></li>
+<li><span class="arithmatex">\(\vec{a}\times(\vec{b}+\vec{c})=\vec{a}\times\vec{b}+\vec{a}\times\vec{c}\)</span></li>
+<li><span class="arithmatex">\((\lambda\vec{a})\times\vec{b}=\lambda(\vec{a}\times\vec{b})=\vec{a}\times(\lambda\vec{b})\)</span></li>
+</ol>
+<p>即不满足交换律（交换取负号），满足分配律和数乘</p>
+<ul>
+<li><span class="arithmatex">\(\vec{a}\times\vec{a}=\vec{0}\)</span></li>
+<li><span class="arithmatex">\(\vec{a}\times\vec{b}\iff\vec{a}\parallel\vec{b}\)</span></li>
+<li>基向量：<span class="arithmatex">\(\vec{i}\times\vec{j}=\vec{k},\ \vec{j}\times\vec{k}=\vec{i},\ \vec{k}\times\vec{i}=\vec{j}\)</span>；<span class="arithmatex">\(\vec{i}\times\vec{i}=\vec{j}\times\vec{j}=\vec{k}\times\vec{k}=\vec{0}\)</span>（即另两轴出一轴，单轴出一零）</li>
+</ul>
+<p><strong>坐标表示</strong></p>
+<div class="arithmatex">\[
+\vec{a}\times\vec{b}=\begin{vmatrix}
+\vec{i}&amp;\vec{j}&amp;\vec{k}\\
+x_a&amp; y_a&amp; z_a\\
+x_b&amp; y_b&amp; z_b
+\end{vmatrix}=\left( y_az_b-z_ay_b,\ x_az_b-z_ax_b,\ x_ay_b-y_ax_b\right)
+\]</div>
+<p>观察可知是余子项展开</p>
+<p><strong>应用</strong></p>
+<ul>
+<li>
+<p><strong>面积</strong>：平行四边形<span class="arithmatex">\(S=|\vec{a}\times\vec{b}|\)</span>；三角形<span class="arithmatex">\(S_{\triangle ABC}=\frac{1}{2}|\overrightarrow{AB}\times\overrightarrow{AB}|\)</span></p>
+<p>（由面积进一步可以求高）</p>
+</li>
+<li>
+<p>求法向量</p>
+</li>
+<li>
+<p>共线判定</p>
+</li>
+<li>
+<p><strong>拉格朗日恒等式：</strong>极其重要！</p>
+<div class="arithmatex">\[
+\begin{gathered}
+\left(\vec{a}\times\vec{b}\right)
+\cdot
+\left(\vec{a'}\times\vec{b'}\right)
+=\begin{vmatrix}
+    \vec{a}\cdot\vec{a'}&amp; \vec{a}\cdot\vec{b'}\\
+    \vec{b}\cdot\vec{a'}&amp; \vec{b}\cdot\vec{b'}
+\end{vmatrix}
+\\
+=\left(\vec{a}\cdot\vec{a'}\right)\left(\vec{b}\cdot\vec{b'}\right)-\left(\vec{a}\cdot\vec{b'}\right)\left(\vec{b}\cdot\vec{a'}\right)
+\end{gathered}
+\]</div>
+</li>
+</ul>
+<div class="arithmatex">\[
+\left(\vec{a}\times\vec{b}\right)^{2}=\vec{a}^2\vec{b}^2-(\vec{a}\cdot\vec{b})^2
+\]</div>
+<h2 id="_11">三向量混合积<a class="headerlink" href="#_11" title="Permanent link">&para;</a></h2>
+<p><strong>定义</strong>（结果为数）：</p>
+<div class="arithmatex">\[
+\left(\vec{a},\vec{b},\vec{c}\right)=\left(\vec{a}\times\vec{b}\right)\cdot\vec{c}
+\]</div>
+<p><strong>计算</strong>:</p>
+<div class="arithmatex">\[
+(\vec{a},\vec{b},\vec{c})=\begin{vmatrix}
+x_a &amp; y_a &amp; z_a\\
+x_b &amp; y_b &amp; z_b\\
+x_c &amp; y_c &amp; z_c
+\end{vmatrix}
+\]</div>
+<p><strong>几何性质</strong>:</p>
+<ul>
+<li><span class="arithmatex">\(|(\vec{a},\vec{b},\vec{c})|\)</span>表示以<span class="arithmatex">\(\vec{a},\vec{b},\vec{c}\)</span>为三条棱的平行六面体体积</li>
+<li><span class="arithmatex">\((\vec{a},\vec{b},\vec{c})&gt;0\iff\vec{a},\vec{b},\vec{c}\)</span> 成右手系；<span class="arithmatex">\((\vec{a},\vec{b},\vec{c})&lt;0\iff\vec{a},\vec{b},\vec{c}\)</span>成左手系；</li>
+<li><strong>四面体体积</strong>：<span class="arithmatex">\(V=\dfrac16\left|(\vec{a},\vec{b},\vec{c})\right|\)</span></li>
+<li>三向量共面的<strong>充要条件</strong>时是混合积为0（平行六面体被压扁）（可推出有共线向量，或含零向量时混合积为0）</li>
+</ul>
+<p><strong>性质</strong>:</p>
+<ul>
+<li>
+<p>轮换不变号</p>
+</li>
+<li>
+<p>对换要变号</p>
+</li>
+<li>
+<p>常量可提出(三个向量均可这样提出，但一次只可提一个)</p>
+<div class="arithmatex">\[
+(\lambda\vec{a},\vec{b},\vec{c})=\lambda(\vec{a},\vec{b},\vec{c})
+\]</div>
+</li>
+<li>
+<p>单个可拆加(三个向量均可这样拆开，但一次只可拆一个)</p>
+<div class="arithmatex">\[
+(\vec{a}+\vec{a}',\vec{b},\vec{c})=(\vec{a},\vec{b},\vec{c})+(\vec{a}',\vec{b},\vec{c})
+\]</div>
+</li>
+</ul>
+<p><strong>应用</strong>：</p>
+<ol>
+<li>三向量共面判定（混合积为0)</li>
+<li>四点共面判定：<span class="arithmatex">\(A,B,C,D\)</span> 共面 <span class="arithmatex">\(\iff(\overrightarrow{AB},\overrightarrow{AC},\overrightarrow{AD})=0\)</span>。</li>
+<li>四面体（混合积绝对值的<span class="arithmatex">\(\frac{1}{6}\)</span>），平行六面体体积（混合积绝对值）计算</li>
+<li>判断两直线是否共面/异面（两直线方向向量还有两直线任意两点连线的方向向量，这三向量的混合积看是否为0）(准确的说：<span class="arithmatex">\((\overrightarrow{M_1M_2},\vec{v}_1,\vec{v}_2)\ne 0\)</span> 即异面；其绝对值除以 <span class="arithmatex">\(|\vec{v}_1\times\vec{v}_2|\)</span> 给出两异面直线的距离.)</li>
+</ol>
+<h2 id="_12">三向量的双重向量积<a class="headerlink" href="#_12" title="Permanent link">&para;</a></h2>
+<p><strong>定义</strong>：</p>
+<p><span class="arithmatex">\(\left(\vec{a}\times\vec{b}\right)\times\vec{c}\)</span>或者<span class="arithmatex">\(\vec{a}\times\left(\vec{b}\times\vec{c}\right)\)</span>称为<strong>双重（二重）向量积</strong>，结果为<strong>向量</strong></p>
+<p><strong>展开公式（核心）</strong>：</p>
+<div class="arithmatex">\[
+\left(\vec{a}\times\vec{b}\right)\times\vec{c}=\vec{b}(\vec{a}\cdot\vec{c})-\vec{a}(\vec{b}\cdot\vec{c})
+\]</div>
+<div class="arithmatex">\[
+\vec{a}\times\left(\vec{b}\times\vec{c}\right)=\vec{b}\left(\vec{a}\cdot\vec{c}\right)-\vec{c}\left(\vec{a}\cdot\vec{b}\right)
+\]</div>
+<p>记忆：中间数乘两边点乘，然后减去从括号内的另外一向量数乘剩余向量按顺序点乘</p>
+<p><strong>几何意义</strong>：</p>
+<p>落在括号里两向量确定的平面里，且垂直于括号外的那一向量。</p>
+<p><strong>向量积不满足结合律</strong>：</p>
+<p>看展开式子<span class="arithmatex">\(\left(\vec{a}\times\vec{b}\right)\times\vec{c}\)</span>和<span class="arithmatex">\(\vec{a}\times\left(\vec{b}\times\vec{c}\right)\)</span>显然不等</p>
+<p><strong>雅可比恒等式</strong>：</p>
+<div class="arithmatex">\[
+\vec{a}\times(\vec{b}\times\vec{c})+\vec{b}\times(\vec{c}\times\vec{a})+\vec{c}\times(\vec{a}\times\vec{b})=\vec{0}
+\]</div>
+<p>三轮换的双重向量积之和为零向量</p>
+<blockquote>
+<p>另：拉格朗日恒等式（上已经提过，但真正书上内容于此提及）</p>
+<div class="arithmatex">\[
+  \begin{gathered}
+  \left(\vec{a}\times\vec{b}\right)
+  \cdot
+  \left(\vec{a'}\times\vec{b'}\right)
+  =\begin{vmatrix}
+      \vec{a}\cdot\vec{a'}&amp; \vec{a}\cdot\vec{b'}\\
+      \vec{b}\cdot\vec{a'}&amp; \vec{b}\cdot\vec{b'}
+  \end{vmatrix}
+  \\
+  =\left(\vec{a}\cdot\vec{a'}\right)\left(\vec{b}\cdot\vec{b'}\right)-\left(\vec{a}\cdot\vec{b'}\right)\left(\vec{b}\cdot\vec{a'}\right)
+  \end{gathered}
+\]</div>
+<div class="arithmatex">\[
+\left(\vec{a}\times\vec{b}\right)^{2}=\vec{a}^2\vec{b}^2-(\vec{a}\cdot\vec{b})^2
+\]</div>
+</blockquote>
+<h1 id="_13">第三章<a class="headerlink" href="#_13" title="Permanent link">&para;</a></h1>
+<h2 id="_14">平面<a class="headerlink" href="#_14" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>一些方程</p>
+<ul>
+<li>
+<p>参数方程：<span class="arithmatex">\(\vec M=\vec M_0+u\vec a+v\vec b\)</span>这是向量式参数方程，拆坐标分量为坐标式参数方程</p>
+</li>
+<li>
+<p>点位式，点到定点的向量和两方位向量混合积为0</p>
+</li>
+<li>三点式，可以得到一定点和两方位向量，转化为点位式即可</li>
+<li>截距式，<span class="arithmatex">\(\frac{x}{a}+\frac{y}{b}+\frac{z}{c}=1\)</span></li>
+</ul>
+</li>
+<li>
+<p>一般方程</p>
+<p>法向量为<span class="arithmatex">\((A,B,C)\)</span></p>
+</li>
+<li>
+<p>法式方程</p>
+<p><span class="arithmatex">\(点法式(不要求n_0)\to 向量式法式(要求n_0) \to 坐标式法式(要求n_0)\)</span></p>
+<p>使得得出的法向量为单位法向量</p>
+<p>一般方程两边法式化，即乘上法式化因子即可得法式方程</p>
+<p>注意常数项<span class="arithmatex">\(-p\)</span>小于等于0，<span class="arithmatex">\(p\)</span>代表平面距离原点的距离</p>
+</li>
+</ul>
+<h2 id="_15">平面与点<a class="headerlink" href="#_15" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>距离：把点带入法式方程取绝对值可以得出（离差就是取绝对值之前的值）（形象理解先把向径投影到法向量上，再减去原点离平面距离，即是距离，画一下图就明白吧）</p>
+<p>或由公式：</p>
+<div class="arithmatex">\[
+d=\frac{|Ax_0+By_0+Cz_0+D|}{\sqrt{A^2+B^2+C^2}}
+\]</div>
+<p>可以得出</p>
+</li>
+<li>
+<p>平面划分空间：通过将点带入一般式方程似乎可以判断两点是否在平面同侧或异侧，由一般式方程得到的法向量<span class="arithmatex">\(n=(x,y,z)\)</span>指向为值增加的那侧</p>
+<p>奇妙的推论：三元一次不等式代表队的就是一个半空间</p>
+</li>
+</ul>
+<h2 id="_16">平面与平面<a class="headerlink" href="#_16" title="Permanent link">&para;</a></h2>
+<p>设两平面的一般式方程得到的法向量为<span class="arithmatex">\(n_1,n_2\)</span></p>
+<p>平行即<span class="arithmatex">\(n_1//n_2且\frac{A_1}{A_2}\neq\frac{D_1}{D_2}\)</span>，相交即<span class="arithmatex">\(n_1\nparallel n_2\)</span>，同平面即四参数比例一致</p>
+<p>注意两向量平行可用比例相同或者叉乘为0判断</p>
+<p>两平面的夹角的cos使用法向量夹角的cos的绝对值（取锐角）</p>
+<p>两平面垂直即<span class="arithmatex">\((A_1,B_1,C_1)\cdot(A_2,B_2,C_2)=0\)</span></p>
+<h2 id="_17">直线<a class="headerlink" href="#_17" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>标准方程，对称式方程（方向向量和一定点决定，注意其中分母可为0，分母为0代表有一坐标分量为定值）</p>
+</li>
+<li>
+<p>两点式方程（取方向向量为两点坐标之差，定点为任一点，可得一标准方程）</p>
+</li>
+<li>
+<p>参数式方程（向量式<span class="arithmatex">\(\vec M=M_0+t\vec v\)</span>，拆开即为坐标式）</p>
+</li>
+<li>
+<p>一般方程：两个平面一般方程，即直线可表示为两平面的交线</p>
+<p>注意直线的方向向量同时垂直于两平面的两法向量，即取<span class="arithmatex">\((A_1,B_1,C_1)\times(A_2,B_2,C_2)\)</span>即可</p>
+<p>如何化对称式？简单,得到方向向量后取一特解带入即可</p>
+</li>
+</ul>
+<h2 id="_18">直线与平面<a class="headerlink" href="#_18" title="Permanent link">&para;</a></h2>
+<ul>
+<li>关键点：直线方向向量和平面法向量的角度关系</li>
+<li>夹角的sin值即两向量夹角的cos值的绝对值（取锐角）</li>
+<li>重合：两向量内积为0且直线标准方程里的<span class="arithmatex">\(M_0(x_0,y_0,z_0)\)</span>带入平面一般式方程里为0（即在上面）</li>
+<li>平行：内积为0但是带入不为0，距离即任一点距平面的距离（可直接取<span class="arithmatex">\(M_0\)</span>)</li>
+<li>相交：内积不为0</li>
+<li>求交点：<ul>
+<li>三方程直接多元方程组求解</li>
+<li>得到直线的坐标式参数方程带入平面方程得到全部</li>
+</ul>
+</li>
+</ul>
+<h2 id="_19">直线与点<a class="headerlink" href="#_19" title="Permanent link">&para;</a></h2>
+<ul>
+<li>关键在于方向向量和向量<span class="arithmatex">\(M_0M\)</span>的运用</li>
+<li>两向量外积的模长除以方向向量的模长为距离（理解为平行四面形的高）</li>
+</ul>
+<h2 id="_20">直线与直线<a class="headerlink" href="#_20" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>关键:利用两方向向量和向量<span class="arithmatex">\(M_1M_2\)</span></p>
+</li>
+<li>
+<p>三向量混合积为0则共面直线，平行重合两方向向量平行（成比例），平行时捕鱼<span class="arithmatex">\(M_1M_2\)</span>平行，重合时向量<span class="arithmatex">\(M_1M_2\)</span>也与这两方向向量平行。</p>
+</li>
+<li>
+<p>三向量混合积不为0则为异面直线</p>
+</li>
+<li>
+<p>两直线夹角怎么求？即方向向量夹角，余弦值用方向向量余弦就可以求出，垂直即两方向向量内积为0</p>
+</li>
+<li>
+<p>两异面直线如何求距离？</p>
+<p>三向量混合积的绝对值除以方向向量外积的模长（可以想象是平行六面体的高）</p>
+<p>注意这个距离等于他们公垂线被两直线截取的长</p>
+</li>
+<li>
+<p>两异面直线如何求公垂线？</p>
+<p>公垂线的方向向量为两异面直线方向向量的外积，目标在于求出过两直线且方向向量为<span class="arithmatex">\(v_1\times v_2\)</span>的直线，怎么求出？包含所有过第一个直线且方向向量为<span class="arithmatex">\(v_1\times v_2\)</span>的直线的平面为定点为<span class="arithmatex">\(M_1\)</span>，方位向量为<span class="arithmatex">\(v_1,v_1\times v_2\)</span>的平面。同理过第二个直线且方向向量为<span class="arithmatex">\(v_1\times v_2\)</span>的直线的平面为定点为<span class="arithmatex">\(M_2\)</span>，方位向量为<span class="arithmatex">\(v_2,v_1\times v_2\)</span>的平面，公垂线同时在两平面内，则两平面交线为公垂线</p>
+</li>
+</ul>
+<h2 id="_21">平面束<a class="headerlink" href="#_21" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>有轴平面束，通过同一直线的所有平面的集合，这个直线叫平面束的轴</p>
+<p>直线的一般式方程包含两平面的一般式方程F，T，则平面束方程为<span class="arithmatex">\(lF+mT=0\)</span>，其中<span class="arithmatex">\(l,m\)</span>不全为0</p>
+</li>
+<li>
+<p>平行平面束：平行于一平面的所有平面的集合</p>
+<p>类比有轴平面束，A,B平面平行，则平面束方程为<span class="arithmatex">\(lF+mT=0\)</span>，其中<span class="arithmatex">\(l,m\)</span>不全为0，且请注意选的<span class="arithmatex">\(l,m\)</span>不可以把<span class="arithmatex">\(x,y,z\)</span>消掉，即</p>
+<div class="arithmatex">\[
+l:-m\neq A_1:A_2=B_1:B_2=C_1:C_2
+\]</div>
+<ul>
+<li>重要推论：把<span class="arithmatex">\(D\)</span>换为为任意实数可表示一平面的平行平面束</li>
+</ul>
+</li>
+</ul>
+<h1 id="_22">第四章<a class="headerlink" href="#_22" title="Permanent link">&para;</a></h1>
+<h2 id="_23">柱面<a class="headerlink" href="#_23" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>动直线<span class="arithmatex">\(l\)</span>沿定曲线<span class="arithmatex">\(C\)</span>平行于某定方向移动，所成的曲面为柱面，<span class="arithmatex">\(l\)</span>为<strong>母线</strong>，<span class="arithmatex">\(C\)</span>为<strong>准线</strong>（同一柱面母线，准线都不唯一）</p>
+</li>
+<li>
+<p>一般求法：给出一母线得出定方向<span class="arithmatex">\(\vec n\)</span>，则可以得出<span class="arithmatex">\((\vec{p}-\vec{c})//\vec{n}\)</span>，联立准线方程即可得出</p>
+<blockquote>
+<p>感性理解：准线相当于把所有坐标压到一个变量里了，然后由平行于定方向相当于由这一个变量得出了一系列线上的坐标，然后类比参数方程变量动然后得出一个柱面且又可去掉这个变量。</p>
+</blockquote>
+</li>
+<li>
+<p>圆柱面求法：得出任一点到轴的距离<span class="arithmatex">\(d\)</span>，则每一点到轴的距离均为<span class="arithmatex">\(d\)</span>。具体来说，假设轴上定点为<span class="arithmatex">\(M_0\)</span>，面上点为<span class="arithmatex">\(M\)</span>，且易知轴的方向即为定方向，则：</p>
+<div class="arithmatex">\[
+\frac{|\overrightarrow{MM_0}\times \vec{n}|}{|\vec n|}=d
+\]</div>
+</li>
+<li>
+<p>一些二次柱面的名称（轴为<span class="arithmatex">\(z\)</span>轴）（感性理解：消掉<span class="arithmatex">\(z\)</span>轴的影响）：</p>
+<ul>
+<li>圆柱面：<span class="arithmatex">\(x^2+y^2=R^2\)</span></li>
+<li>椭圆柱面：<span class="arithmatex">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\)</span></li>
+<li>双曲柱面：<span class="arithmatex">\(\frac{x^2}{a^2}-\frac{y^2}{b^2}=1\)</span></li>
+<li>抛物柱面：<span class="arithmatex">\(y^2=2px\)</span></li>
+</ul>
+</li>
+<li>
+<p>结论：任意只有两元的方程都表示一个柱面（母线平行于于另外一轴）（如<span class="arithmatex">\(F(x,y)=0\)</span>表示一个母线平行于<span class="arithmatex">\(z\)</span>轴的柱面。</p>
+</li>
+<li>
+<p>射影柱面：可知任何一个曲线均可通过消元变成两个仅双变量的方程，即任何一个曲线均蕴含了仅双变量方程的能力，而双变量方程又为柱面。</p>
+<ul>
+<li>
+<p>如一曲线消去<span class="arithmatex">\(z\)</span>得<span class="arithmatex">\(F(x,y)=0\)</span>，这个方程则表示<strong>这个曲线对<span class="arithmatex">\(xOy\)</span>坐标面射影的射影柱面</strong>。</p>
+</li>
+<li>
+<p>对这个柱面方程取另一元为0，得到一个曲线，即</p>
+<div class="arithmatex">\[
+\begin{cases}
+F(x,y)=0,\\
+z=0
+\end{cases}
+\]</div>
+<p>即这个曲线在<span class="arithmatex">\(xOy\)</span>坐标面上的<strong>射影曲线</strong></p>
+</li>
+<li>
+<p>别的坐标面的射影柱面和射影曲线同理</p>
+</li>
+</ul>
+</li>
+</ul>
+<h2 id="_24">锥面<a class="headerlink" href="#_24" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>动直线<span class="arithmatex">\(l\)</span>过定点<span class="arithmatex">\(M_0\)</span>（<strong>顶点</strong>）并沿定曲线<span class="arithmatex">\(C\)</span>（<strong>准线</strong>）移动所成的曲面，<span class="arithmatex">\(l\)</span>为<strong>母线</strong></p>
+</li>
+<li>
+<p>求法：顶点连接准线一点形成一直线列一方程，和准线的方程联立即可得到方程</p>
+</li>
+<li>
+<p>常见锥面：</p>
+<ul>
+<li>
+<p>二次锥面（椭圆锥面）:<span class="arithmatex">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=0\)</span>，顶点原点，轴为<span class="arithmatex">\(z\)</span>轴，<span class="arithmatex">\(a=b\)</span>时为正圆锥面</p>
+</li>
+<li>
+<p>圆锥面：就是圆锥面（）</p>
+<blockquote>
+<p>圆锥面求法：母线与轴成定角度<span class="arithmatex">\(\alpha\)</span>，设轴的方向为<span class="arithmatex">\(\vec n\)</span>，则：</p>
+<div class="arithmatex">\[
+\frac{|\overrightarrow{M_0M}\cdot \vec n|}{|\overrightarrow{M_0M}||\vec n|}=\cos \alpha
+\]</div>
+<p>展开后即可（可以两边进行平方）</p>
+</blockquote>
+</li>
+</ul>
+</li>
+<li>
+<p>关于<span class="arithmatex">\(x,y,z\)</span>的齐次方程<span class="arithmatex">\(F(x,y,z)=0\)</span>为锥面（以原点为顶点</p>
+<blockquote>
+<ul>
+<li>可以进行坐标轴平移推广到更普遍的情况：</li>
+</ul>
+<p>以 <span class="arithmatex">\(M_0(x_0,y_0,z_0)\)</span> 为顶点的锥面，其方程是关于</p>
+<div class="arithmatex">\[
+X=x-x_0,\quad Y=y-y_0,\quad Z=z-z_0
+\]</div>
+<p>的<strong>齐次方程</strong> <span class="arithmatex">\(F(X,Y,Z)=0\)</span></p>
+<ul>
+<li>特殊情况下，这个方程可能只表示一个原点，如<span class="arithmatex">\(x^2+y^2+z^2=0\)</span>，这样称为具有实定点的虚锥面</li>
+</ul>
+</blockquote>
+</li>
+</ul>
+<h2 id="_25">旋转曲面<a class="headerlink" href="#_25" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>一曲线（<strong>母线</strong>）绕同一平面内的一条定直线（<strong>旋转轴/轴</strong>）旋转一周所成的曲面叫做<strong>旋转曲面</strong>，或称为<strong>回转曲面</strong></p>
+</li>
+<li>
+<p>一些术语的定义：母线上任意点绕轴旋转时会成为一个圆（通过此点且与旋转轴垂直的平面与旋转曲面相交的线），这个圆叫<strong>纬圆</strong>/<strong>纬线</strong>，相应的母线又被叫做<strong>经线</strong></p>
+</li>
+<li>
+<p>一般求法：</p>
+<p>给定一点母线上点<span class="arithmatex">\(M_1\)</span>,用以下方式得出过此点的纬圆：</p>
+<ul>
+<li>
+<p>于轴上找一定点<span class="arithmatex">\(M_0\)</span>,<span class="arithmatex">\(M\)</span>在<span class="arithmatex">\(M_1M_0\)</span>半径，<span class="arithmatex">\(M_0\)</span>球心的球上，得一方程</p>
+</li>
+<li>
+<p><span class="arithmatex">\(MM_1\)</span>垂直于轴（即垂直于轴的定方向），得一方程</p>
+</li>
+</ul>
+<p>随后和母线方程联立即可得到旋转面方程。</p>
+</li>
+<li>
+<p>将某一条母线所在平面取为坐标面，旋转轴取为坐标轴（于此坐标面上的一轴）的旋转曲面：</p>
+<p>以<span class="arithmatex">\(xOy\)</span>为例，<span class="arithmatex">\(y\)</span>轴为旋转轴为例。</p>
+<ul>
+<li>
+<p>顶点取原点，则球方程为<span class="arithmatex">\(x^2+y^2+z^2=x_1^2+y_1^2\)</span></p>
+</li>
+<li>
+<p><span class="arithmatex">\(MM_1\perp (0,1,0) \to (y-y_1)=0\to y_1=y\)</span></p>
+</li>
+<li>
+<p>2式带入1式得到<span class="arithmatex">\(x_1=\pm\sqrt{x^2+z^2}\)</span></p>
+</li>
+<li>
+<p>带入母线方程<span class="arithmatex">\(F(x_1,y_1)=0\)</span>得<span class="arithmatex">\(F(\pm\sqrt{x^2+z^2},y)=0\)</span></p>
+<blockquote>
+<p>规律，母线方程中作为旋转轴的元直接换，不作为轴的那个元换为另两个元平方开根后取正负号。</p>
+</blockquote>
+</li>
+</ul>
+</li>
+<li>
+<p>常见旋转曲面：</p>
+<table>
+<thead>
+<tr>
+<th>母线（某一坐标面内）</th>
+<th>轴</th>
+<th>旋转面</th>
+<th>方程</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>圆 <span class="arithmatex">\(x^2+z^2=R^2\)</span></td>
+<td><span class="arithmatex">\(z\)</span></td>
+<td>球面</td>
+<td><span class="arithmatex">\(x^2+y^2+z^2=R^2\)</span></td>
+</tr>
+<tr>
+<td>椭圆 <span class="arithmatex">\(\frac{x^2}{a^2}+\frac{z^2}{c^2}=1\)</span></td>
+<td><span class="arithmatex">\(z\)</span></td>
+<td>旋转椭球面（绕长轴转叫<strong>长形旋转椭球面</strong>，绕短轴转叫<strong>扁形旋转椭球面</strong>）</td>
+<td><span class="arithmatex">\(\frac{x^2+y^2}{a^2}+\frac{z^2}{c^2}=1\)</span></td>
+</tr>
+<tr>
+<td>双曲线 <span class="arithmatex">\(\frac{x^2}{a^2}-\frac{z^2}{c^2}=1\)</span></td>
+<td><span class="arithmatex">\(z\)</span>（虚轴）</td>
+<td>单叶旋转双曲面</td>
+<td><span class="arithmatex">\(\frac{x^2+y^2}{a^2}-\frac{z^2}{c^2}=1\)</span></td>
+</tr>
+<tr>
+<td>双曲线 <span class="arithmatex">\(\frac{x^2}{a^2}-\frac{z^2}{c^2}=1\)</span></td>
+<td><span class="arithmatex">\(x\)</span>（实轴）</td>
+<td>双叶旋转双曲面</td>
+<td><span class="arithmatex">\(\frac{x^2}{a^2}-\frac{y^2+z^2}{c^2}=1\)</span></td>
+</tr>
+<tr>
+<td>抛物线 <span class="arithmatex">\(y^2=2pz\)</span></td>
+<td><span class="arithmatex">\(z\)</span></td>
+<td>旋转抛物面</td>
+<td><span class="arithmatex">\(x^2+y^2=2pz\)</span></td>
+</tr>
+<tr>
+<td>直线（过轴上一点）</td>
+<td>轴</td>
+<td>圆锥面</td>
+<td>—</td>
+</tr>
+</tbody>
+</table>
+</li>
+</ul>
+<h2 id="_26">椭球面<a class="headerlink" href="#_26" title="Permanent link">&para;</a></h2>
+<ul>
+<li>
+<p>定义</p>
+<div class="arithmatex">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=1
+\]</div>
+<p>所表示的曲面叫<strong>椭球面</strong>/<strong>椭圆面</strong>，此方程为<strong>标准方程</strong>，<span class="arithmatex">\(a,b,c\)</span>为任意的正常数，通常假定<span class="arithmatex">\(a\ge b\ge c\)</span></p>
+</li>
+<li>
+<p>基本性质和一些定义</p>
+<ul>
+<li>
+<p>对称性：关于三坐标轴（<strong>主轴</strong>）都对称，关于三坐标面（<strong>主平面</strong>）都对称，关于原点（<strong>中心</strong>）对称</p>
+</li>
+<li>
+<p>顶点：曲面与坐标轴相交的六个交点<span class="arithmatex">\((\pm a,0,0),(0,\pm b,0),(0,0,\pm c)\)</span>叫做椭球面的<strong>顶点</strong></p>
+</li>
+<li>
+<p>一条坐标轴上两顶点间的线段及其长度叫椭球面的<strong>轴</strong>，从中心到任一顶点间的线段及其长度叫椭球面的<strong>半轴</strong>。</p>
+<p>当<span class="arithmatex">\(a&gt;b&gt;c\)</span>时，<span class="arithmatex">\(2a,2b,2c\)</span>分别叫做椭球面的长轴，中轴和短轴，相应的<span class="arithmatex">\(a,b,c\)</span>分别叫做椭球面的半长轴，半中轴和半短轴。</p>
+</li>
+<li>
+<p>当<span class="arithmatex">\(a=b=c\)</span>时为<strong>球面</strong>，<span class="arithmatex">\(a&gt;b=c\)</span>时为<strong>长形旋转椭球面</strong>，<span class="arithmatex">\(a=c&gt;b\)</span>时为<strong>扁形旋转椭球面</strong>，<span class="arithmatex">\(a,b,c\)</span>两两不相等时为<strong>三轴椭球面</strong>。</p>
+</li>
+<li>
+<p><span class="arithmatex">\(x\le|a|,y\le|b|,z\le|c|\)</span>即椭球面完全封闭在一个长方体内</p>
+</li>
+</ul>
+</li>
+<li>
+<p>平行截割法：</p>
+<p>用平面去截取此曲面得到截口以方便研究，常用平行于坐标面的平面截取</p>
+<ul>
+<li>
+<p>三个坐标面截取得到的三个截口均为椭圆，叫做椭球面的<strong>主截线</strong>（或<strong>主椭圆</strong>）</p>
+</li>
+<li>
+<p>假设平行于<span class="arithmatex">\(xOy\)</span>平面，即</p>
+<div class="arithmatex">\[
+\begin{cases}
+\frac{x^2}{a^2}+\frac{y^2}{b^2}=1-\frac{h^2}{c^2},\\
+z=h
+\end{cases}
+\]</div>
+<p>可知<span class="arithmatex">\(|h|&gt;c\)</span>无图形，<span class="arithmatex">\(|h|=c\)</span>时为一点，<span class="arithmatex">\(|h|&lt;c\)</span>时为一椭圆</p>
+<div class="arithmatex">\[
+\frac{x^2}{a^2(1-h^2/c^2)}+\frac{y^2}{b^2(1-h^2/c^2)}=1
+\]</div>
+<p>这个椭圆各顶点直接从方程中即可得出(注意<span class="arithmatex">\(z=h\)</span>)，注意<span class="arithmatex">\(h\)</span>变大，椭圆相应变小，这个椭圆变动过程形成了这个椭球面</p>
+</li>
+</ul>
+</li>
+<li>
+<p>参数方程</p>
+<div class="arithmatex">\[
+\begin{cases}
+x=a\cos \theta \cos \phi,\\
+y=b\cos \theta \sin \phi,\\
+z=c\sin \theta
+\end{cases}
+\]</div>
+</li>
+</ul>
+<h2 id="_27">双曲面<a class="headerlink" href="#_27" title="Permanent link">&para;</a></h2>
+<h3 id="_28">单叶双曲面<a class="headerlink" href="#_28" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>标准方程</p>
+<div class="arithmatex">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=1
+\]</div>
+</li>
+<li>
+<p>与<span class="arithmatex">\(z\)</span>轴不相交，和<span class="arithmatex">\(x\)</span>轴交于<span class="arithmatex">\((\pm a,0,0)\)</span>，和<span class="arithmatex">\(y\)</span>轴交于<span class="arithmatex">\((0,\pm b,0)\)</span>，这四点为<strong>顶点</strong></p>
+</li>
+<li>
+<p>截面法</p>
+<ul>
+<li>
+<p><span class="arithmatex">\(xOy\)</span>截取：一个椭圆，称为单叶双曲面的<strong>腰椭圆</strong></p>
+<p>平行于这个面的面截取即一椭圆不断变动（这些椭圆的焦点为一双曲线）</p>
+</li>
+<li>
+<p><span class="arithmatex">\(xOz\)</span>截取（<span class="arithmatex">\(yOz\)</span>同理）：<span class="arithmatex">\(\frac{x^2}{a^2}-\frac{z^2}{c^2}=1\)</span>，一个实轴长<span class="arithmatex">\(a\)</span>，虚轴长<span class="arithmatex">\(b\)</span>的双曲线</p>
+<ul>
+<li>
+<p>平行于<span class="arithmatex">\(xOz\)</span>的面截取即<span class="arithmatex">\(y=h\)</span>带入得</p>
+<div class="arithmatex">\[
+\frac{x^2}{a^2}-\frac{z^2}{c^2}=1-\frac{h^2}{b^2}
+\]</div>
+<p>当<span class="arithmatex">\(|h|=|b|\)</span>时退化为两个斜率相反的线在原点相交的形状，当<span class="arithmatex">\(|h|\neq |b|\)</span>时候会出现式子右部正好或负号，对应不同双曲线，这也说明了在截面移动的过程中实轴和虚轴会发生交换。</p>
+</li>
+</ul>
+</li>
+</ul>
+</li>
+<li>
+<p>单叶旋转双曲面：<span class="arithmatex">\(a=b\)</span>的时候为双曲线绕<span class="arithmatex">\(z\)</span>轴旋转的单叶旋转双曲面</p>
+</li>
+</ul>
+<h3 id="_29">双叶双曲面<a class="headerlink" href="#_29" title="Permanent link">&para;</a></h3>
+<ul>
+<li>
+<p>标准方程：</p>
+<div class="arithmatex">\[
+\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=-1
+\]</div>
+</li>
+<li>
+<p>只有两个顶点，且都在<span class="arithmatex">\(z\)</span>轴上<span class="arithmatex">\((0,0,\pm c)\)</span></p>
+</li>
+<li>
+<p>截面法</p>
+<ul>
+<li><span class="arithmatex">\(xOy\)</span>截取得滚木<ul>
+<li>与其平行的面截取<span class="arithmatex">\(z=h\)</span>得<span class="arithmatex">\(\frac{x^2}{a^2}+\frac{y^2}{b^2}=\frac{h^2}{c^2}-1\)</span>，可知<span class="arithmatex">\(|h|&lt;|c|\)</span>得滚木，<span class="arithmatex">\(|h|=|c|\)</span>得顶点，<span class="arithmatex">\(|h|&gt;|c|\)</span>得椭圆</li>
+</ul>
+</li>
+<li><span class="arithmatex">\(xOz,yOz\)</span>截取得双曲线（但都是以<span class="arithmatex">\(z\)</span>为实轴，即使与其平行的面也是以<span class="arithmatex">\(z\)</span>为实轴）</li>
+</ul>
+</li>
+<li>
+<p>如果<span class="arithmatex">\(a=b\)</span>则为双曲线绕<span class="arithmatex">\(z\)</span>轴旋转的双叶旋转双曲面</p>
+</li>
+</ul>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tabs", "navigation.sections"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "\u5df2\u590d\u5236", "clipboard.copy": "\u590d\u5236", "search.result.more.one": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.more.other": "\u5728\u8be5\u9875\u4e0a\u8fd8\u6709 # \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.none": "\u6ca1\u6709\u627e\u5230\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.one": "\u627e\u5230 1 \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.other": "# \u4e2a\u7b26\u5408\u6761\u4ef6\u7684\u7ed3\u679c", "search.result.placeholder": "\u952e\u5165\u4ee5\u5f00\u59cb\u641c\u7d22", "search.result.term.missing": "\u7f3a\u5c11", "select.version": "\u9009\u62e9\u5f53\u524d\u7248\u672c"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      
+        <script src="../../javascripts/comments.js"></script>
+      
+        <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+      
+    
+  </body>
+</html>
