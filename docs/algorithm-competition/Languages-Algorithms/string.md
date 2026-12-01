@@ -93,7 +93,7 @@ ull get_hash(ull L,ull R){return H[R]-H[L-1]*P[R-L+1];}
 - 一个字符串S的 **border**，是这样一个字符串 $S_{0}$ ，满足 $S_{0}$**既是S的前缀也是S的后缀，但**$S_{0}\ne S$**。**
 - 一个字符串可以有多个 border，也可以一个 border 都没有。
 
-由此定义**前缀数组  **$next[i]$ ：
+由此定义**前缀数组**$next[i]$ ：
 
 - $next[i]$ 表示 的前缀 $S[0...i-1]$ 的**最长的 border 的长度**。特别地,若不存在任何 border，则$next[i]=0$。 
 

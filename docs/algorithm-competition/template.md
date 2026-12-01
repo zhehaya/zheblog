@@ -54,17 +54,52 @@ namespace HLD{
     }
 }
 ```
+### 运用：LCA
 
+```cpp
+#include<bits/stdc++.h>
+#define N 514514
+using namespace std;
+int n,m,s;
+namespace BIT{
+    struct bitnode{//信息可包括最大权值和权值和
+    };
+}
+namespace HLD{
+   //......见上
+}
+void precalc()
+{
+    HLD::dfs1(s,0);
+    HLD::dfs2(s,0,s);
+}
+int main()
+{
+ cin>>n>>m>>s;
+ for(int i=1;i<n;i++) {
+    int x,y;
+    cin>>x>>y;
+    HLD::tree[x].push_back(y);
+    HLD::tree[y].push_back(x);
+ }
+ precalc();
+ while(m--){
+    int a,b;
+    cin>>a>>b;
+    cout<<HLD::lca(a,b)<<endl;
+ }
+}
+```
 ## 树状数组
 
 ```cpp
-namespace BIT{
+struct BIT{
    int bit[N];//树状数组本体
-   int n;//树状数组大小
+   int bn;//树状数组大小//记得
    int lowbit(int x) {return x&(-x);}
    void update(int id,int date)//单点加
    {
-        for(int i=id;i<=n;i+=lowbit(i)) bit[i]+=date;
+        for(int i=id;i<=bn;i+=lowbit(i)) bit[i]+=date;
    }
    int query(int id)//查询前缀和
    {
@@ -72,12 +107,12 @@ namespace BIT{
         for(int i=id;i>0;i-=lowbit(i)) res+=bit[i];
         return res;
    }
-}
+};
 ```
 
 ## 快速幂
 
-#### 递归写法
+### 递归写法
 
 ```cpp
 long long fast_pow(long long a,long long k){
@@ -90,7 +125,7 @@ long long fast_pow(long long a,long long k){
 }
 ```
 
-#### 非递归写法
+### 非递归写法
 
 ```cpp
 long long fast_pow(long long a,long long k)
@@ -119,6 +154,12 @@ memset(t,val,sizeof(t));
 
 !!!note
     注意：`int`数组只能初始化为`-1`或`0`，`char`数组则可以任意（有关字节存储问题）
+
+### 极大值：
+
+```cpp
+memset(dis, 0x3f, sizeof dis);   // → 0x3f3f3f3f3f3f3f3f ≈ 4.55e18
+```
 
 ## SAM
 
@@ -346,6 +387,7 @@ for(int i=1;i<=n;i++){
 AC::total[i]=0;
 //cout<<"kk";
 }
+ cin>>t;
 AC::bfs_fail();
 AC::query(t);
 AC::topo();
@@ -552,85 +594,6 @@ ios::sync_with_stdio(0);
 cin.tie(0);cout.tie(0);
 ```
 
-## LCA
-
-```cpp
-#include<bits/stdc++.h>
-#define N 514514
-using namespace std;
-int n,m,s;
-namespace BIT{
-    struct bitnode{//信息包括最大权值和权值和
-
-    };
-
-}
-namespace HLD{
-    //树的常规信息---
-    vector<int>tree[N];
-    int fa[N],size[N],depth[N];//深度用于lca
-    //---树的常规信息
-    int top[N];//链头
-    int wson[N];//重儿子
-    int hld_dfn[N],dfncnt;//dfn序（一条重链和一个子树dfn序连续
-    void dfs1(int u,int father){//第一次dfs找到重儿子，父亲,子树重量和深度
-        size[u]=1;fa[u]=father;
-        depth[u]=depth[father]+1;
-        for(int v:tree[u])
-        {
-            if(v!=father){//不回父边
-                dfs1(v,u);
-                size[u]+=size[v];
-                if(size[v]>size[wson[u]]) wson[u]=v;//重儿子更换
-            }
-            
-        }
-    }
-    void dfs2(int u,int father,int utop){//第二次dfs创建重链，标记链头，找到dfn序
-        top[u]=utop;
-        hld_dfn[u]=(++dfncnt);//dfs序
-        //.........//可添加dfs序维护的东西
-        if(wson[u]!=0) dfs2(wson[u],u,utop);//先遍历重儿子，链头不变
-        for(int v:tree[u]){
-            if(v!=father&&v!=wson[u]){
-                dfs2(v,u,v);//再遍历轻儿子，链头变为轻儿子自身
-            }
-        }
-    }
-    int lca(int u,int v){//使用HLD找到LCA//也可改为返回ans
-        while(top[u]!=top[v])
-        {
-            if(depth[top[u]]>depth[top[v]]) swap(u,v);//保证v的链头深度较深
-            //...//这里可以更新dfs序中的[hld_dfn[top[v]],hld_dfn[v]]
-            v=fa[top[v]];
-        }
-        if(depth[u]>depth[v]) swap(u,v);// 保证v比较深
-        //...//这里可以更新[hld_dfn[u],hld_dfn[v]]
-        return u;
-    }
-}
-void precalc()
-{
-    HLD::dfs1(s,0);
-    HLD::dfs2(s,0,s);
-}
-int main()
-{
- cin>>n>>m>>s;
- for(int i=1;i<n;i++) {
-    int x,y;
-    cin>>x>>y;
-    HLD::tree[x].push_back(y);
-    HLD::tree[y].push_back(x);
- }
- precalc();
- while(m--){
-    int a,b;
-    cin>>a>>b;
-    cout<<HLD::lca(a,b)<<endl;
- }
-}
-```
 
 ## FHQ treap
 
@@ -812,13 +775,217 @@ $$\sum_{i=0}^{k}\binom{n}{i}\binom{m}{k-i}=\binom{n+m}{k}$$
 ## 语法，STL 记录
 
 - `reverse(a, a + n)` 可以翻转 $a$ 的前 $n$ 个元素（需要 `<algorithm>`）。
+- 打乱：
+
+  ```cpp
+  mt19937 rng(chrono::steady_clock::now().time_since_epoch().count());//种子
+  shuffle((v).begin(), (v).end(), rng);//打乱
+  ```
 - `scanf()` 返回 `EOF`（即 $-1$）时表示输入结束 / 读入失败。
 - `low = x & -x` 取出 $x$ 最低位的 1（lowbit）；`__builtin_ctz(low)` 返回这个 1 所在的位置（从 0 开始计），常用于状压 dp。
 - `map` 内部按 key 升序排序（红黑树，弱序），遍历写法：
 
+  ```cpp
+  for (auto& [key, val] : mp) {cout << key << " " << val << "\n";}
+  ```
+
+## 离散化
+
 ```cpp
-for (auto& [key, val] : mp) {
-    cout << key << " " << val << "\n";
+vector<int> s;
+void disc_build(){                    // 排序去重，调用一次
+    sort(s.begin(),s.end());
+    s.erase(unique(s.begin(),s.end()),s.end());
+}
+int get(int x){                       // x 的名次，0-index
+    return int(lower_bound(s.begin(),s.end(),x)-s.begin());
+}
+// 要 1-index 就返回 +1；离散化后名次即"第几小"
+```
+
+静态数组版本：
+
+```cpp
+const int MAXN = 100005;        // 按数据量开，留点余量
+int s[MAXN];                    // 存放待离散化的原始值
+int m = 0;                      // 当前元素个数
+void disc_build(){              // 排序去重，调用一次
+    sort(s, s + m);
+    m = int(unique(s, s + m) - s);   // 去重后新的长度
+}
+int get(int x){                 // x 的名次，0-index
+    return int(lower_bound(s, s + m, x) - s);
+}
+// 要 1-index 就返回 +1；离散化后名次即"第几小"
+```
+
+### **关于二分查找的STL**
+
+二者都在**已排序**区间($[first, last)$)上做二分查找，复杂度 $O(\log n)$：
+
+|                                 | 含义                        | 返回   |
+| ------------------------------- | --------------------------- | ------ |
+| `lower_bound(first, last, val)` | 第一个 **$\ge val$** 的位置 | 迭代器 |
+| `upper_bound(first, last, val)` | 第一个 **$> val$** 的位置   | 迭代器 |
+
+两者都返回迭代器，找不到时返回 `last`。所以：
+
+- 区间内等于 `val` 的元素个数 = `upper_bound - lower_bound`
+- 判断 `val` 是否存在：`it != last && *it == val`
+- `lower_bound` 的返回值就是 `val` 的**可插入位置**（保持有序）
+
+
+## 多项式板子
+
+```cpp
+#include <bits/stdc++.h>
+using namespace std;
+typedef long long ll; typedef unsigned long long ull; typedef unsigned u32;
+
+/* ---------- 任意模数 NTT（三模 + CRT，998244353 自动走单模） ---------- */
+const u32 P1=998244353,P2=1004535809,P3=469762049;
+template<u32 M> u32 pw(u32 a,u32 e){u32 r=1;for(;e;e>>=1,a=(ll)a*a%M)if(e&1)r=(ll)r*a%M;return r;}
+template<u32 M> void ntt(vector<u32>&a,bool iv){
+    int n=a.size();
+    for(int i=1,j=0;i<n;i++){int b=n>>1;for(;j&b;b>>=1)j^=b;j^=b;if(i<j)swap(a[i],a[j]);}
+    for(int L=2;L<=n;L<<=1){
+        u32 w=pw<M>(3,(M-1)/L); if(iv)w=pw<M>(w,M-2);
+        for(int i=0;i<n;i+=L){u32 c=1;
+            for(int j=0;j<L/2;j++,c=(ll)c*w%M){
+                u32 u=a[i+j],v=(ll)c*a[i+j+L/2]%M;
+                a[i+j]=u+v<M?u+v:u+v-M; a[i+j+L/2]=u>=v?u-v:u-v+M;}
+        }
+    }
+    if(iv){u32 ni=pw<M>(n,M-2);for(auto&x:a)x=(ll)x*ni%M;}
+}
+template<u32 M> vector<u32> cv(vector<u32>a,vector<u32>b){
+    int n=a.size(),m=b.size(),s=1;while(s<n+m-1)s<<=1;
+    a.resize(s);b.resize(s);ntt<M>(a,0);ntt<M>(b,0);
+    for(int i=0;i<s;i++)a[i]=(ll)a[i]*b[i]%M;
+    ntt<M>(a,1);a.resize(n+m-1);return a;
+}
+const ll I12=pw<P2>(P1,P2-2), I123=pw<P3>((ll)P1*P2%P3,P3-2);
+vector<ll> conv(vector<ll>a,vector<ll>b,ll mod){
+    int n=a.size(),m=b.size(); if(!n||!m)return{};
+    for(ll&x:a)x=(x%mod+mod)%mod;
+    for(ll&x:b)x=(x%mod+mod)%mod;
+    if(mod==(ll)P1){                                   // P=998244353：单模快路//不需要这种快路可以去掉
+        vector<u32>x(n),y(m);
+        for(int i=0;i<n;i++)x[i]=a[i];
+        for(int i=0;i<m;i++)y[i]=b[i];
+        auto c=cv<P1>(x,y); return vector<ll>(c.begin(),c.end());
+    }
+    vector<u32>x1(n),y1(m),x2(n),y2(m),x3(n),y3(m);
+    for(int i=0;i<n;i++){x1[i]=a[i]%P1;x2[i]=a[i]%P2;x3[i]=a[i]%P3;}
+    for(int i=0;i<m;i++){y1[i]=b[i]%P1;y2[i]=b[i]%P2;y3[i]=b[i]%P3;}
+    auto c1=cv<P1>(x1,y1),c2=cv<P2>(x2,y2),c3=cv<P3>(x3,y3);
+    vector<ll> r(n+m-1); ull p12=(ull)P1*P2%mod;
+    for(int i=0;i<n+m-1;i++){
+        ull t1=(c2[i]+P2-c1[i]%P2)%P2*I12%P2, u=c1[i]+(ull)P1*t1;
+        ull t2=(c3[i]+P3-u%P3)%P3*I123%P3;
+        r[i]=(u%mod+p12*(t2%mod)%mod)%mod;
+    }
+    return r;
+}
+
+/* ---------- 多项式的一些函数（以下要求模数为素数） ---------- */
+ll M=998244353;
+ll qp(ll a,ll e){ll r=1%M;a%=M;for(;e;e>>=1,a=a*a%M)if(e&1)r=r*a%M;return r;}
+vector<ll> mul(const vector<ll>&a,const vector<ll>&b){return conv(a,b,M);}
+vector<ll> Inv(const vector<ll>&f,int n){              // f[0]!=0
+    vector<ll> g(1,qp(f[0],M-2));
+    for(int m=1;m<n;m<<=1){
+        vector<ll> t(f.begin(),f.begin()+min((int)f.size(),2*m));
+        t=mul(t,g); t.resize(2*m);
+        for(ll&x:t)x=(M-x)%M; t[0]=(t[0]+2)%M;
+        g=mul(g,t); g.resize(2*m);
+    }
+    g.resize(n); return g;
+}
+vector<ll> Ln(const vector<ll>&f,int n){               // f[0]==1
+    vector<ll> d(max(1,(int)f.size()-1));
+    for(int i=1;i<(int)f.size();i++)d[i-1]=f[i]*i%M;
+    auto t=mul(d,Inv(f,n)); t.resize(n-1);
+    vector<ll> r(n); for(int i=1;i<n;i++)r[i]=t[i-1]*qp(i,M-2)%M;
+    return r;
+}
+vector<ll> Exp(const vector<ll>&f,int n){              // f[0]==0
+    vector<ll> g(1,1);
+    for(int m=1;m<n;m<<=1){
+        auto l=Ln(g,2*m); l.resize(2*m);
+        vector<ll> h(f.begin(),f.begin()+min((int)f.size(),2*m)); h.resize(2*m);
+        for(int i=0;i<2*m;i++)h[i]=(h[i]-l[i]+M)%M;
+        h[0]=(h[0]+1)%M;
+        g=mul(g,h); g.resize(2*m);
+    }
+    g.resize(n); return g;
+}
+
+```
+
+用法：先写 `M = 模数;`，然后 `conv(a,b,M)` 或 `mul(a,b)` / `Inv(f,n)` / `Ln(f,n)` / `Exp(f,n)`，返回值长度就是你要的 `n`，已经规约好。
+
+三个提醒（只要记这三条）：
+- `mod` 上限 $2^{31}-1$，$n$ 到 $10^6$ 都没问题（$P_1P_2P_3\approx4.7\times10^{26}$）。
+- 模数恰好是 998244353 时它就是单模 NTT，不会变慢，不用改代码。
+- `Inv/Ln/Exp` 用了 $M-2$ 次幂求逆，只对素数模成立；真遇到合数模又必须求逆，把 `qp(x,M-2)` 换成扩展欧几里得即可（`Ln/Exp` 还额外要求 $1..n$ 可逆，一般合数模下无解，别硬上）。
+
+下面这段 `main` 可以直接放在模板下面运行。输入是：
+
+```
+3 2 1000000007
+1 2 3
+4 5
+```
+
+```cpp
+int main(){
+    ios::sync_with_stdio(0); cin.tie(0);
+
+    /* ===== 场景 1：只做卷积，M 一行都不用写 ===== */
+    int n, m; ll mod;
+    cin >> n >> m >> mod;                  // 3 2 1000000007
+    vector<ll> a(n), b(m);
+    for (ll &x : a) cin >> x;              // 1 2 3
+    for (ll &x : b) cin >> x;              // 4 5
+    auto c = conv(a, b, mod);              // 模数直接当参数传进去
+    for (ll x : c) cout << x << ' ';       // 4 13 22 15
+    cout << '\n';
+
+    /* ===== 场景 2：要用 Inv/Ln/Exp，开头设一次 M 就够了 ===== */
+    M = mod;                               // 只有这一行算"设置"，之后不用再管
+    auto g = Inv(a, 4);                    // 1/(1+2x+3x^2) mod x^4
+    for (ll x : g) cout << x << ' ';       // 1 1000000005 1 4
+    cout << '\n';
+
+    vector<ll> f = {0, 1, 0, 0};            // f(x)=x，f[0] 必须为 0 才能 Exp
+    auto e = Exp(f, 5);                    // e^x = 1 + x + x^2/2 + x^3/6 + x^4/24
+    for (ll x : e) cout << x << ' ';       // 1 1 500000004 166666668 41666667
+    cout << '\n';
+
+    /* ===== 混用也没问题：conv 只认它自己的第三个参数 ===== */
+    auto c2 = conv(a, b, 998244353);       // 跟上面的 M=1e9+7 毫无关系
+    for (ll x : c2) cout << x << ' ';      // 4 13 22 15
+    cout << '\n';
+    return 0;
 }
 ```
+
+实际输出如下（已运行验证）：
+
+```
+4 13 22 15
+1 1000000005 1 4
+1 1 500000004 166666668 41666667
+4 13 22 15
+```
+
+对应关系可以这样看：
+
+- 第 1 行：`conv(a,b,1000000007)`，$(1+2x+3x^2)(4+5x)=4+13x+22x^2+15x^3$。这一步完全没有用到 `M`。
+- 第 2 行：`Inv(a,4)` 使用的是 `M=1e9+7`，结果是 $1-2x+x^2+4x^3$，把负系数写成模数下表示，就是 `1000000005`。
+- 第 3 行：`Exp` 同样使用 `M=1e9+7`，其中 $1/2=500000004$、$1/6=166666668$、$1/24=41666667$，它们都是模数下的表示。
+- 第 4 行：`conv` 传入的模数是 `998244353`，`M` 还是刚才设置的 `1e9+7`，但结果并没有受影响，这说明 `conv` 与 `M` 完全独立。
+
+一句话记法：**在 `conv` 里，模数由第三个参数指定；`M` 只负责那组没有模数参数的高级函数。** 因此，做题时的流程通常是：先 `cin >> mod`，再 `M = mod;`，然后全部调用 `conv(a,b,mod)` 或全部调用 `mul/Inv/Exp`；反正两者使用同一个值，不会出错。
 

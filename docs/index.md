@@ -1221,6 +1221,16 @@ hr {
     - [高中的算法笔记](OI笔记/index.md)
 
     - [复健的算法笔记](algorithm-competition/index.md)
+    
+- :octicons-bookmark-16:{ .lg .middle } __大学数学笔记__
+
+    ---
+
+    - [解析几何](math-note/解析几何.md)
+
+    - [高等代数](math-note/高等代数.md)
+
+    - [数学分析](math-note/数学分析.md)
 
 </div>
 ##大事祭
